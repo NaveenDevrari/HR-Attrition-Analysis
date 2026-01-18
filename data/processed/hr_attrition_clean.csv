@@ -1,0 +1,1471 @@
+Age,AgeGroup,Department,JobRole,MonthlyIncome,IncomeGroup,OverTime,Attrition,YearsAtCompany,JobSatisfaction,WorkLifeBalance
+41,36-45,Sales,Sales Executive,5993,Medium,Yes,Yes,6,4,1
+49,46-55,Research & Development,Research Scientist,5130,Medium,No,No,10,2,3
+37,36-45,Research & Development,Laboratory Technician,2090,Low,Yes,Yes,0,3,3
+33,26-35,Research & Development,Research Scientist,2909,Low,Yes,No,8,3,3
+27,26-35,Research & Development,Laboratory Technician,3468,Medium,No,No,2,2,3
+32,26-35,Research & Development,Laboratory Technician,3068,Medium,No,No,7,4,2
+59,55+,Research & Development,Laboratory Technician,2670,Low,Yes,No,1,1,2
+30,26-35,Research & Development,Laboratory Technician,2693,Low,No,No,1,3,3
+38,36-45,Research & Development,Manufacturing Director,9526,High,No,No,9,3,3
+36,36-45,Research & Development,Healthcare Representative,5237,Medium,No,No,7,3,2
+35,26-35,Research & Development,Laboratory Technician,2426,Low,No,No,5,2,3
+29,26-35,Research & Development,Laboratory Technician,4193,Medium,Yes,No,9,3,3
+31,26-35,Research & Development,Research Scientist,2911,Low,No,No,5,3,2
+34,26-35,Research & Development,Laboratory Technician,2661,Low,No,No,2,4,3
+28,26-35,Research & Development,Laboratory Technician,2028,Low,Yes,Yes,4,3,3
+29,26-35,Research & Development,Manufacturing Director,9980,High,No,No,10,1,3
+32,26-35,Research & Development,Research Scientist,3298,Medium,Yes,No,6,2,2
+22,18-25,Research & Development,Laboratory Technician,2935,Low,Yes,No,1,4,2
+53,46-55,Sales,Manager,15427,Very High,No,No,25,4,3
+38,36-45,Research & Development,Research Scientist,3944,Medium,Yes,No,3,4,3
+24,18-25,Research & Development,Manufacturing Director,4011,Medium,No,No,4,3,2
+36,36-45,Sales,Sales Representative,3407,Medium,No,Yes,5,1,3
+34,26-35,Research & Development,Research Director,11994,Very High,No,No,12,2,3
+21,18-25,Research & Development,Research Scientist,1232,Low,No,No,0,4,3
+34,26-35,Research & Development,Research Scientist,2960,Low,No,Yes,4,1,3
+53,46-55,Research & Development,Manager,19094,Very High,No,No,14,3,2
+32,26-35,Research & Development,Research Scientist,3919,Medium,Yes,Yes,10,1,3
+42,36-45,Sales,Sales Executive,6825,High,No,No,9,2,3
+44,36-45,Research & Development,Healthcare Representative,10248,Very High,No,No,22,4,3
+46,46-55,Sales,Manager,18947,Very High,No,No,2,1,2
+33,26-35,Research & Development,Laboratory Technician,2496,Low,No,No,1,4,3
+44,36-45,Research & Development,Healthcare Representative,6465,High,Yes,No,4,4,4
+30,26-35,Research & Development,Laboratory Technician,2206,Low,No,No,10,3,3
+39,36-45,Sales,Sales Representative,2086,Low,No,Yes,1,4,4
+24,18-25,Research & Development,Research Scientist,2293,Low,Yes,Yes,2,4,2
+43,36-45,Research & Development,Research Scientist,2645,Low,No,No,5,3,2
+50,46-55,Sales,Sales Representative,2683,Low,Yes,Yes,3,3,3
+35,26-35,Sales,Sales Representative,2014,Low,No,No,2,4,3
+36,36-45,Research & Development,Research Scientist,3419,Medium,Yes,No,1,1,4
+33,26-35,Sales,Sales Executive,5376,Medium,No,No,5,1,3
+35,26-35,Research & Development,Laboratory Technician,1951,Low,No,No,1,4,3
+27,26-35,Research & Development,Laboratory Technician,2341,Low,No,No,1,1,3
+26,26-35,Research & Development,Laboratory Technician,2293,Low,No,Yes,1,3,2
+27,26-35,Sales,Sales Executive,8726,High,No,No,9,3,3
+30,26-35,Research & Development,Laboratory Technician,4011,Medium,No,No,12,4,3
+41,36-45,Research & Development,Research Director,19545,Very High,No,Yes,22,3,3
+34,26-35,Sales,Sales Executive,4568,Medium,No,No,9,3,3
+37,36-45,Research & Development,Research Scientist,3022,Medium,No,No,1,2,3
+46,46-55,Sales,Sales Executive,5772,Medium,Yes,No,9,4,3
+35,26-35,Research & Development,Laboratory Technician,2269,Low,No,No,1,4,3
+48,46-55,Research & Development,Laboratory Technician,5381,Medium,Yes,Yes,1,3,3
+28,26-35,Research & Development,Laboratory Technician,3441,Medium,Yes,Yes,2,3,2
+44,36-45,Sales,Sales Executive,5454,Medium,Yes,No,4,1,2
+35,26-35,Research & Development,Healthcare Representative,9884,High,Yes,No,4,1,3
+26,26-35,Sales,Sales Executive,4157,Medium,Yes,No,2,4,2
+33,26-35,Research & Development,Research Director,13458,Very High,Yes,No,15,4,3
+35,26-35,Sales,Sales Executive,9069,High,No,No,9,1,2
+35,26-35,Research & Development,Laboratory Technician,4014,Medium,Yes,No,2,1,3
+31,26-35,Research & Development,Laboratory Technician,5915,Medium,No,No,7,4,2
+37,36-45,Research & Development,Manufacturing Director,5993,Medium,No,No,7,3,4
+32,26-35,Research & Development,Manufacturing Director,6162,High,Yes,No,9,4,3
+38,36-45,Research & Development,Laboratory Technician,2406,Low,No,No,10,4,3
+50,46-55,Research & Development,Research Director,18740,Very High,Yes,No,27,3,2
+59,55+,Sales,Sales Executive,7637,High,No,No,21,1,2
+36,36-45,Research & Development,Healthcare Representative,10096,Very High,No,No,17,3,3
+55,46-55,Research & Development,Manager,14756,Very High,Yes,No,5,3,3
+36,36-45,Research & Development,Manufacturing Director,6499,High,No,No,6,2,3
+45,36-45,Research & Development,Research Scientist,9724,High,No,No,1,1,3
+35,26-35,Research & Development,Research Scientist,2194,Low,No,No,3,1,2
+36,36-45,Research & Development,Research Scientist,3388,Medium,Yes,Yes,1,3,2
+59,55+,Sales,Sales Executive,5473,Medium,No,No,4,3,2
+29,26-35,Research & Development,Research Scientist,2703,Low,No,No,5,2,3
+31,26-35,Research & Development,Research Scientist,2501,Low,No,No,1,2,3
+32,26-35,Research & Development,Research Scientist,6220,High,No,No,10,2,3
+36,36-45,Research & Development,Laboratory Technician,3038,Medium,No,No,1,4,3
+31,26-35,Research & Development,Manufacturing Director,4424,Medium,No,No,11,4,3
+35,26-35,Sales,Sales Executive,4312,Medium,No,No,15,1,3
+45,36-45,Research & Development,Research Director,13245,Very High,Yes,No,0,1,4
+37,36-45,Research & Development,Research Director,13664,Very High,No,No,5,3,4
+46,46-55,Human Resources,Human Resources,5021,Medium,Yes,No,4,2,3
+30,26-35,Research & Development,Laboratory Technician,5126,Medium,Yes,No,10,4,2
+35,26-35,Research & Development,Research Scientist,2859,Low,No,No,6,3,3
+55,46-55,Sales,Sales Executive,10239,Very High,No,No,1,4,3
+38,36-45,Research & Development,Research Scientist,5329,Medium,Yes,No,13,4,3
+34,26-35,Research & Development,Manufacturing Director,4325,Medium,No,No,5,2,3
+56,55+,Research & Development,Manufacturing Director,7260,High,No,No,6,4,2
+23,18-25,Sales,Sales Representative,2322,Low,No,No,0,1,3
+51,46-55,Research & Development,Laboratory Technician,2075,Low,No,No,4,4,3
+30,26-35,Research & Development,Healthcare Representative,4152,Medium,No,No,11,4,3
+46,46-55,Sales,Sales Executive,9619,High,No,Yes,9,4,3
+40,36-45,Research & Development,Healthcare Representative,13503,Very High,No,No,22,2,2
+51,46-55,Sales,Sales Executive,5441,Medium,Yes,No,10,4,1
+30,26-35,Sales,Sales Executive,5209,Medium,Yes,No,11,2,2
+46,46-55,Research & Development,Healthcare Representative,10673,Very High,Yes,No,10,1,2
+32,26-35,Sales,Sales Executive,5010,Medium,No,No,11,3,3
+54,46-55,Research & Development,Research Director,13549,Very High,No,No,4,3,1
+24,18-25,Sales,Sales Executive,4999,Medium,No,No,3,3,2
+28,26-35,Sales,Sales Executive,4221,Medium,No,No,5,3,4
+58,55+,Sales,Sales Executive,13872,Very High,No,No,37,3,2
+44,36-45,Research & Development,Laboratory Technician,2042,Low,No,No,3,2,4
+37,36-45,Human Resources,Human Resources,2073,Low,Yes,Yes,3,1,3
+32,26-35,Research & Development,Research Scientist,2956,Low,No,No,1,1,3
+20,18-25,Research & Development,Laboratory Technician,2926,Low,Yes,Yes,1,4,3
+34,26-35,Research & Development,Research Scientist,4809,Medium,No,No,16,3,3
+37,36-45,Research & Development,Healthcare Representative,5163,Medium,No,No,1,4,4
+59,55+,Human Resources,Manager,18844,Very High,No,No,3,4,3
+50,46-55,Research & Development,Research Director,18172,Very High,Yes,No,8,2,2
+25,18-25,Sales,Sales Executive,5744,Medium,Yes,Yes,6,3,3
+25,18-25,Research & Development,Research Scientist,2889,Low,No,No,2,4,3
+22,18-25,Research & Development,Laboratory Technician,2871,Low,No,No,0,4,3
+51,46-55,Research & Development,Healthcare Representative,7484,High,No,No,13,1,2
+34,26-35,Research & Development,Laboratory Technician,6074,High,Yes,Yes,9,3,3
+54,46-55,Human Resources,Manager,17328,Very High,Yes,No,5,4,3
+24,18-25,Research & Development,Laboratory Technician,2774,Low,No,No,5,3,3
+34,26-35,Research & Development,Research Scientist,4505,Medium,No,No,1,2,3
+37,36-45,Sales,Sales Executive,7428,High,No,No,5,4,3
+34,26-35,Research & Development,Manager,11631,Very High,No,No,11,1,3
+36,36-45,Sales,Sales Executive,9738,High,No,No,9,4,3
+36,36-45,Research & Development,Laboratory Technician,2835,Low,No,No,1,4,3
+43,36-45,Sales,Manager,16959,Very High,Yes,No,25,4,4
+30,26-35,Research & Development,Research Scientist,2613,Low,No,No,10,3,2
+33,26-35,Sales,Sales Executive,6146,High,No,No,7,2,4
+56,55+,Research & Development,Research Scientist,4963,Medium,Yes,Yes,5,2,3
+51,46-55,Research & Development,Research Director,19537,Very High,No,No,20,3,3
+31,26-35,Sales,Sales Executive,6172,High,Yes,Yes,7,3,2
+26,26-35,Research & Development,Research Scientist,2368,Low,No,No,5,2,2
+58,55+,Research & Development,Healthcare Representative,10312,Very High,No,Yes,40,4,2
+19,18-25,Sales,Sales Representative,1675,Low,Yes,Yes,0,3,2
+22,18-25,Research & Development,Laboratory Technician,2523,Low,No,No,2,4,3
+49,46-55,Research & Development,Manufacturing Director,6567,High,No,No,15,1,2
+43,36-45,Research & Development,Research Scientist,4739,Medium,No,No,3,3,3
+50,46-55,Sales,Sales Executive,9208,High,No,No,2,4,3
+31,26-35,Sales,Sales Executive,4559,Medium,Yes,Yes,2,3,3
+41,36-45,Sales,Sales Executive,8189,High,Yes,No,9,3,3
+26,26-35,Human Resources,Human Resources,2942,Low,No,No,8,3,3
+36,36-45,Research & Development,Manufacturing Director,4941,Medium,No,No,3,2,3
+51,46-55,Research & Development,Manufacturing Director,10650,Very High,No,Yes,4,4,3
+39,36-45,Sales,Sales Executive,5902,Medium,No,No,15,3,4
+25,18-25,Sales,Sales Executive,8639,High,No,No,2,3,3
+30,26-35,Human Resources,Human Resources,6347,High,Yes,No,11,4,1
+32,26-35,Research & Development,Laboratory Technician,4200,Medium,No,Yes,5,1,4
+45,36-45,Research & Development,Research Scientist,3452,Medium,No,No,6,4,2
+38,36-45,Research & Development,Research Scientist,4317,Medium,Yes,No,3,3,3
+30,26-35,Research & Development,Research Scientist,2632,Low,No,No,5,3,2
+32,26-35,Sales,Sales Executive,4668,Medium,No,No,8,4,4
+30,26-35,Research & Development,Research Scientist,3204,Medium,No,No,3,1,3
+30,26-35,Research & Development,Laboratory Technician,2720,Low,No,No,5,4,3
+41,36-45,Research & Development,Manager,17181,Very High,No,No,7,1,2
+41,36-45,Research & Development,Laboratory Technician,2238,Low,No,No,5,1,3
+19,18-25,Research & Development,Laboratory Technician,1483,Low,No,No,1,2,3
+40,36-45,Research & Development,Research Scientist,5605,Medium,No,No,20,2,3
+35,26-35,Sales,Sales Executive,7295,High,No,No,10,2,3
+53,46-55,Sales,Sales Representative,2306,Low,Yes,No,7,3,1
+45,36-45,Research & Development,Laboratory Technician,2348,Low,No,No,17,2,1
+32,26-35,Sales,Sales Executive,8998,High,No,No,9,4,3
+29,26-35,Research & Development,Manufacturing Director,4319,Medium,No,No,10,3,3
+51,46-55,Research & Development,Manufacturing Director,6132,High,No,No,1,3,3
+58,55+,Research & Development,Research Scientist,3346,Medium,Yes,No,1,2,2
+40,36-45,Sales,Sales Executive,10855,Very High,No,No,12,4,2
+34,26-35,Sales,Sales Representative,2231,Low,No,No,4,3,3
+22,18-25,Research & Development,Research Scientist,2323,Low,No,No,2,4,3
+27,26-35,Research & Development,Research Scientist,2024,Low,No,No,2,2,1
+28,26-35,Research & Development,Research Scientist,2713,Low,No,No,5,4,1
+57,55+,Research & Development,Healthcare Representative,9439,High,Yes,No,5,4,1
+27,26-35,Research & Development,Research Scientist,2566,Low,Yes,No,1,3,2
+50,46-55,Research & Development,Manager,19926,Very High,No,No,5,2,3
+41,36-45,Research & Development,Research Scientist,2451,Low,No,No,9,3,3
+30,26-35,Sales,Sales Executive,9419,High,No,No,10,4,3
+38,36-45,Sales,Sales Executive,8686,High,No,No,8,4,4
+32,26-35,Research & Development,Research Scientist,3038,Medium,No,No,5,3,3
+27,26-35,Research & Development,Research Scientist,3058,Medium,Yes,No,5,2,2
+19,18-25,Sales,Sales Representative,2325,Low,No,Yes,0,1,4
+36,36-45,Research & Development,Laboratory Technician,2088,Low,No,No,8,2,2
+30,26-35,Research & Development,Laboratory Technician,3072,Medium,No,No,12,1,3
+45,36-45,Sales,Sales Executive,5006,Medium,Yes,No,5,1,4
+56,55+,Research & Development,Research Scientist,4257,Medium,Yes,No,2,1,3
+33,26-35,Research & Development,Research Scientist,2500,Low,No,No,3,4,4
+19,18-25,Research & Development,Laboratory Technician,1102,Low,No,Yes,1,4,2
+46,46-55,Sales,Sales Executive,10453,Very High,No,No,24,1,3
+38,36-45,Research & Development,Laboratory Technician,2288,Low,No,No,2,4,3
+31,26-35,Research & Development,Research Scientist,3929,Medium,Yes,No,4,4,3
+34,26-35,Research & Development,Research Scientist,2311,Low,No,No,3,2,3
+41,36-45,Sales,Sales Representative,3140,Medium,Yes,Yes,4,2,2
+50,46-55,Research & Development,Laboratory Technician,3690,Medium,No,No,3,3,2
+53,46-55,Research & Development,Manufacturing Director,4450,Medium,No,No,4,1,3
+33,26-35,Research & Development,Research Scientist,2756,Low,No,No,8,2,3
+40,36-45,Research & Development,Manager,19033,Very High,No,No,20,3,3
+55,46-55,Research & Development,Research Director,18722,Very High,No,No,24,2,3
+34,26-35,Research & Development,Manufacturing Director,9547,High,No,No,10,3,2
+51,46-55,Research & Development,Healthcare Representative,13734,Very High,No,No,7,2,3
+52,46-55,Research & Development,Manager,19999,Very High,No,No,33,3,3
+27,26-35,Research & Development,Research Scientist,2279,Low,No,No,7,2,2
+35,26-35,Research & Development,Manufacturing Director,5916,Medium,Yes,Yes,1,3,3
+43,36-45,Research & Development,Research Scientist,2089,Low,No,No,5,4,4
+45,36-45,Research & Development,Manager,16792,Very High,No,No,20,4,3
+37,36-45,Research & Development,Research Scientist,3564,Medium,Yes,No,8,1,2
+35,26-35,Research & Development,Laboratory Technician,4425,Medium,No,No,6,2,3
+42,36-45,Research & Development,Manufacturing Director,5265,Medium,No,No,5,3,3
+38,36-45,Research & Development,Manufacturing Director,6553,High,No,No,1,3,3
+38,36-45,Research & Development,Manufacturing Director,6261,High,No,No,7,4,1
+27,26-35,Research & Development,Manufacturing Director,4298,Medium,No,No,2,1,3
+49,46-55,Research & Development,Manufacturing Director,6804,High,Yes,No,7,4,3
+34,26-35,Research & Development,Research Scientist,3815,Medium,Yes,No,5,3,4
+40,36-45,Research & Development,Laboratory Technician,2741,Low,Yes,No,7,4,4
+38,36-45,Research & Development,Healthcare Representative,6673,High,Yes,Yes,1,1,3
+29,26-35,Sales,Sales Executive,7639,High,No,Yes,10,4,2
+22,18-25,Research & Development,Research Scientist,2328,Low,Yes,No,4,2,2
+36,36-45,Research & Development,Laboratory Technician,2153,Low,No,No,8,4,3
+40,36-45,Research & Development,Healthcare Representative,4876,Medium,No,No,3,4,1
+46,46-55,Research & Development,Healthcare Representative,9396,High,No,No,4,1,3
+32,26-35,Sales,Sales Executive,10400,Very High,No,Yes,14,4,2
+30,26-35,Research & Development,Manufacturing Director,8474,High,No,No,11,3,3
+27,26-35,Sales,Sales Executive,9981,High,No,No,7,3,3
+51,46-55,Research & Development,Research Director,12490,Very High,No,No,10,2,1
+30,26-35,Research & Development,Research Scientist,2657,Low,Yes,Yes,5,1,3
+41,36-45,Sales,Manager,13591,Very High,Yes,No,1,4,3
+30,26-35,Sales,Sales Executive,6696,High,No,Yes,6,1,2
+29,26-35,Research & Development,Research Scientist,2058,Low,No,Yes,6,3,2
+45,36-45,Sales,Sales Executive,8865,High,No,No,19,4,3
+54,46-55,Sales,Sales Executive,5940,Medium,No,No,6,1,3
+36,36-45,Research & Development,Laboratory Technician,5914,Medium,No,No,13,2,4
+33,26-35,Research & Development,Research Scientist,2622,Low,No,No,3,2,3
+37,36-45,Research & Development,Research Director,12185,Very High,Yes,No,10,4,3
+38,36-45,Sales,Sales Executive,10609,Very High,No,No,16,3,2
+31,26-35,Research & Development,Manufacturing Director,4345,Medium,No,No,5,3,3
+59,55+,Research & Development,Research Scientist,2177,Low,No,No,1,4,3
+37,36-45,Sales,Sales Representative,2793,Low,No,No,9,4,3
+29,26-35,Sales,Sales Executive,7918,High,No,No,11,4,3
+35,26-35,Sales,Sales Executive,8789,High,No,No,10,3,4
+29,26-35,Research & Development,Research Scientist,2389,Low,Yes,Yes,4,4,2
+52,46-55,Research & Development,Laboratory Technician,3212,Medium,No,No,2,4,2
+42,36-45,Research & Development,Manager,19232,Very High,No,No,22,4,3
+59,55+,Human Resources,Human Resources,2267,Low,No,No,2,3,2
+50,46-55,Sales,Manager,19517,Very High,No,No,7,4,2
+33,26-35,Research & Development,Laboratory Technician,2436,Low,Yes,Yes,5,4,1
+43,36-45,Sales,Manager,16064,Very High,Yes,No,17,4,3
+33,26-35,Research & Development,Laboratory Technician,2707,Low,No,Yes,9,1,4
+52,46-55,Sales,Manager,19068,Very High,Yes,No,33,3,4
+32,26-35,Sales,Sales Representative,3931,Medium,No,No,4,2,3
+32,26-35,Research & Development,Laboratory Technician,3730,Medium,Yes,Yes,3,3,1
+39,36-45,Research & Development,Laboratory Technician,2232,Low,No,No,3,3,3
+32,26-35,Sales,Sales Executive,4465,Medium,No,No,3,4,3
+41,36-45,Research & Development,Research Scientist,3072,Medium,No,No,1,1,2
+40,36-45,Research & Development,Research Scientist,3319,Medium,No,No,9,4,3
+45,36-45,Research & Development,Manager,19202,Very High,No,No,24,4,3
+31,26-35,Research & Development,Research Director,13675,Very High,No,No,2,3,3
+33,26-35,Research & Development,Research Scientist,2911,Low,No,No,2,4,2
+34,26-35,Research & Development,Manufacturing Director,5957,Medium,No,No,11,1,3
+37,36-45,Research & Development,Research Scientist,3920,Medium,No,No,3,1,2
+45,36-45,Research & Development,Manufacturing Director,6434,High,No,No,3,3,3
+37,36-45,Research & Development,Manufacturing Director,10048,Very High,No,Yes,1,3,3
+39,36-45,Research & Development,Healthcare Representative,10938,Very High,No,No,19,3,3
+29,26-35,Research & Development,Research Scientist,2340,Low,No,No,6,4,3
+42,36-45,Research & Development,Research Scientist,6545,High,Yes,No,3,1,3
+29,26-35,Sales,Sales Executive,6931,High,No,No,3,4,3
+25,18-25,Research & Development,Manufacturing Director,4898,Medium,No,No,4,3,3
+42,36-45,Research & Development,Laboratory Technician,2593,Low,Yes,No,9,1,3
+40,36-45,Research & Development,Research Director,19436,Very High,No,No,21,3,3
+51,46-55,Research & Development,Research Scientist,2723,Low,No,No,1,4,2
+31,26-35,Research & Development,Laboratory Technician,3479,Medium,No,Yes,5,2,4
+32,26-35,Research & Development,Laboratory Technician,2794,Low,No,No,5,2,1
+38,36-45,Sales,Sales Executive,5249,Medium,No,No,8,4,3
+32,26-35,Research & Development,Laboratory Technician,2176,Low,No,No,6,1,3
+46,46-55,Sales,Manager,16872,Very High,Yes,No,7,2,2
+28,26-35,Research & Development,Laboratory Technician,3485,Medium,No,Yes,0,3,1
+29,26-35,Sales,Sales Executive,6644,High,No,No,0,2,3
+31,26-35,Research & Development,Healthcare Representative,5582,Medium,No,No,9,4,3
+25,18-25,Research & Development,Healthcare Representative,4000,Medium,No,No,6,1,3
+45,36-45,Research & Development,Healthcare Representative,13496,Very High,Yes,No,20,4,3
+36,36-45,Research & Development,Laboratory Technician,3210,Medium,No,No,15,4,3
+55,46-55,Research & Development,Manager,19045,Very High,Yes,No,36,1,3
+47,46-55,Research & Development,Manager,11849,Very High,Yes,Yes,10,2,2
+28,26-35,Research & Development,Research Scientist,2070,Low,No,No,5,4,2
+37,36-45,Sales,Sales Executive,6502,High,No,No,5,4,4
+21,18-25,Research & Development,Research Scientist,3230,Medium,No,No,3,3,4
+37,36-45,Research & Development,Research Director,13603,Very High,Yes,No,5,4,3
+35,26-35,Research & Development,Manager,11996,Very High,No,No,7,2,2
+38,36-45,Sales,Sales Executive,5605,Medium,Yes,No,8,1,3
+26,26-35,Research & Development,Manufacturing Director,6397,High,No,No,6,2,1
+50,46-55,Research & Development,Research Director,19144,Very High,No,No,10,2,2
+53,46-55,Research & Development,Research Director,17584,Very High,Yes,No,5,3,2
+42,36-45,Sales,Sales Executive,4907,Medium,No,No,20,3,3
+29,26-35,Sales,Sales Executive,4554,Medium,No,No,10,4,2
+55,46-55,Research & Development,Laboratory Technician,5415,Medium,Yes,No,10,4,3
+26,26-35,Research & Development,Healthcare Representative,4741,Medium,Yes,No,5,1,3
+37,36-45,Research & Development,Research Scientist,2115,Low,No,No,17,4,3
+44,36-45,Research & Development,Laboratory Technician,3161,Medium,Yes,Yes,1,3,1
+38,36-45,Research & Development,Healthcare Representative,5745,Medium,No,No,2,4,3
+26,26-35,Research & Development,Laboratory Technician,2373,Low,Yes,Yes,3,2,3
+28,26-35,Research & Development,Research Scientist,3310,Medium,No,No,5,4,3
+49,46-55,Research & Development,Research Director,18665,Very High,Yes,No,3,1,3
+36,36-45,Research & Development,Research Scientist,4485,Medium,No,No,8,2,3
+31,26-35,Sales,Sales Representative,2789,Low,No,No,2,2,2
+26,26-35,Sales,Sales Executive,5828,Medium,Yes,Yes,8,4,3
+37,36-45,Research & Development,Research Scientist,2326,Low,Yes,No,4,4,2
+42,36-45,Sales,Sales Executive,13525,Very High,No,No,20,2,4
+18,,Research & Development,Laboratory Technician,1420,Low,No,Yes,0,3,3
+35,26-35,Sales,Sales Executive,8020,High,No,No,11,2,2
+36,36-45,Research & Development,Laboratory Technician,3688,Medium,No,No,1,4,3
+51,46-55,Research & Development,Manufacturing Director,5482,Medium,No,No,4,2,3
+41,36-45,Sales,Manager,16015,Very High,No,No,22,2,3
+18,,Sales,Sales Representative,1200,Low,No,No,0,3,3
+28,26-35,Research & Development,Healthcare Representative,5661,Medium,No,No,8,1,3
+31,26-35,Sales,Sales Executive,6929,High,No,No,8,4,2
+39,36-45,Research & Development,Healthcare Representative,9613,High,No,No,18,4,2
+36,36-45,Research & Development,Laboratory Technician,5674,Medium,No,No,9,2,3
+32,26-35,Sales,Sales Executive,5484,Medium,No,No,13,3,2
+38,36-45,Research & Development,Research Director,12061,Very High,No,No,10,2,3
+58,55+,Research & Development,Healthcare Representative,5660,Medium,Yes,No,5,3,3
+31,26-35,Research & Development,Research Scientist,4821,Medium,Yes,No,5,4,3
+31,26-35,Human Resources,Human Resources,6410,High,No,No,2,1,3
+45,36-45,Research & Development,Laboratory Technician,5210,Medium,No,No,24,1,3
+31,26-35,Research & Development,Research Scientist,2695,Low,Yes,No,2,4,1
+33,26-35,Research & Development,Manager,11878,Very High,No,No,10,2,3
+39,36-45,Research & Development,Manager,17068,Very High,Yes,No,21,1,3
+43,36-45,Research & Development,Laboratory Technician,2455,Low,No,No,8,4,3
+49,46-55,Research & Development,Healthcare Representative,13964,Very High,Yes,No,7,3,3
+52,46-55,Research & Development,Research Scientist,4941,Medium,No,Yes,8,2,2
+27,26-35,Research & Development,Research Scientist,2478,Low,Yes,No,4,2,2
+32,26-35,Sales,Sales Executive,5228,Medium,Yes,No,13,2,3
+27,26-35,Sales,Sales Executive,4478,Medium,Yes,No,5,3,3
+31,26-35,Sales,Sales Executive,7547,High,No,No,7,4,3
+32,26-35,Research & Development,Research Scientist,5055,Medium,No,No,7,4,2
+28,26-35,Research & Development,Research Scientist,3464,Medium,Yes,Yes,3,4,2
+30,26-35,Research & Development,Research Scientist,5775,Medium,No,No,10,4,3
+31,26-35,Research & Development,Manufacturing Director,8943,High,No,No,10,3,3
+39,36-45,Research & Development,Manager,19272,Very High,No,No,21,4,3
+39,36-45,Sales,Sales Executive,5238,Medium,Yes,Yes,1,3,2
+33,26-35,Sales,Sales Executive,4682,Medium,No,No,7,4,2
+47,46-55,Research & Development,Research Director,18300,Very High,No,No,3,3,3
+43,36-45,Research & Development,Laboratory Technician,5257,Medium,No,No,9,3,4
+27,26-35,Sales,Sales Executive,6349,High,Yes,No,5,2,3
+54,46-55,Research & Development,Research Scientist,4869,Medium,No,No,4,3,2
+43,36-45,Research & Development,Healthcare Representative,9985,High,No,No,1,1,2
+45,36-45,Research & Development,Research Scientist,3697,Medium,No,No,10,4,3
+40,36-45,Sales,Sales Executive,7457,High,Yes,No,4,4,2
+29,26-35,Research & Development,Laboratory Technician,2119,Low,Yes,Yes,7,1,2
+29,26-35,Research & Development,Laboratory Technician,3983,Medium,No,No,3,4,3
+30,26-35,Sales,Sales Executive,6118,High,No,No,10,3,3
+27,26-35,Sales,Sales Executive,6214,High,No,No,8,2,3
+37,36-45,Research & Development,Manufacturing Director,6347,High,No,No,6,4,2
+38,36-45,Research & Development,Research Director,11510,Very High,Yes,No,11,4,3
+31,26-35,Research & Development,Manufacturing Director,7143,High,Yes,No,11,4,2
+29,26-35,Sales,Sales Executive,8268,High,Yes,No,7,2,3
+35,26-35,Research & Development,Manufacturing Director,8095,High,No,No,16,2,3
+23,18-25,Research & Development,Research Scientist,2904,Low,No,No,4,4,2
+41,36-45,Research & Development,Manufacturing Director,6032,High,Yes,No,5,2,3
+47,46-55,Sales,Sales Representative,2976,Low,No,No,0,3,3
+42,36-45,Research & Development,Research Director,15992,Very High,No,No,1,4,3
+29,26-35,Sales,Sales Executive,4649,Medium,No,No,4,3,2
+42,36-45,Human Resources,Human Resources,2696,Low,Yes,No,3,3,3
+32,26-35,Research & Development,Laboratory Technician,2370,Low,No,No,8,2,3
+48,46-55,Sales,Manager,12504,Very High,No,No,0,3,1
+37,36-45,Research & Development,Research Scientist,5974,Medium,Yes,No,7,1,3
+30,26-35,Sales,Sales Executive,4736,Medium,Yes,No,2,3,4
+26,26-35,Sales,Sales Executive,5296,Medium,No,No,8,3,3
+42,36-45,Research & Development,Healthcare Representative,6781,High,No,No,1,4,3
+21,18-25,Sales,Sales Representative,2174,Low,Yes,Yes,3,2,3
+36,36-45,Sales,Sales Executive,6653,High,No,No,1,4,3
+36,36-45,Sales,Sales Executive,9699,High,No,No,13,4,3
+57,55+,Research & Development,Healthcare Representative,6755,High,No,No,3,3,3
+40,36-45,Research & Development,Laboratory Technician,2213,Low,Yes,No,7,3,3
+21,18-25,Sales,Sales Representative,2610,Low,No,No,3,4,2
+33,26-35,Sales,Sales Representative,2851,Low,Yes,Yes,1,3,3
+37,36-45,Research & Development,Laboratory Technician,3452,Medium,No,No,5,1,3
+46,46-55,Research & Development,Manufacturing Director,5258,Medium,No,No,1,3,4
+41,36-45,Sales,Sales Executive,9355,High,No,Yes,8,2,3
+50,46-55,Research & Development,Healthcare Representative,10496,Very High,No,No,4,4,3
+40,36-45,Sales,Sales Executive,6380,High,Yes,Yes,6,3,3
+31,26-35,Research & Development,Research Scientist,2657,Low,Yes,No,2,2,3
+21,18-25,Sales,Sales Representative,2716,Low,No,Yes,1,2,3
+29,26-35,Research & Development,Research Scientist,2201,Low,No,No,3,4,3
+35,26-35,Research & Development,Healthcare Representative,6540,High,No,No,1,2,3
+27,26-35,Research & Development,Laboratory Technician,3816,Medium,No,No,5,2,3
+28,26-35,Sales,Sales Executive,5253,Medium,No,No,7,4,3
+49,46-55,Research & Development,Healthcare Representative,10965,Very High,No,No,5,3,3
+51,46-55,Sales,Sales Executive,4936,Medium,No,No,7,4,2
+36,36-45,Research & Development,Research Scientist,2543,Low,No,No,2,3,3
+34,26-35,Sales,Sales Executive,5304,Medium,Yes,Yes,5,4,2
+55,46-55,Research & Development,Manager,16659,Very High,Yes,No,5,4,3
+24,18-25,Sales,Sales Executive,4260,Medium,Yes,No,5,3,4
+30,26-35,Sales,Sales Representative,2476,Low,No,No,1,2,3
+26,26-35,Research & Development,Research Scientist,3102,Medium,No,Yes,6,1,3
+22,18-25,Research & Development,Research Scientist,2244,Low,No,No,2,2,3
+36,36-45,Sales,Sales Executive,7596,High,No,No,10,3,3
+30,26-35,Research & Development,Research Scientist,2285,Low,Yes,Yes,1,4,3
+37,36-45,Research & Development,Laboratory Technician,3034,Medium,No,No,18,1,2
+40,36-45,Sales,Sales Executive,5715,Medium,No,No,5,2,3
+42,36-45,Research & Development,Laboratory Technician,2576,Low,No,No,5,1,3
+37,36-45,Research & Development,Manufacturing Director,4197,Medium,Yes,No,1,2,2
+43,36-45,Research & Development,Research Director,14336,Very High,No,No,25,2,3
+40,36-45,Research & Development,Laboratory Technician,3448,Medium,No,No,1,3,3
+54,46-55,Research & Development,Research Director,19406,Very High,No,No,4,1,2
+34,26-35,Sales,Sales Executive,6538,High,No,No,3,3,3
+31,26-35,Research & Development,Manufacturing Director,4306,Medium,No,No,13,1,1
+43,36-45,Research & Development,Laboratory Technician,2258,Low,No,No,3,4,3
+43,36-45,Research & Development,Healthcare Representative,4522,Medium,Yes,No,5,3,3
+25,18-25,Sales,Sales Executive,4487,Medium,Yes,No,5,4,3
+37,36-45,Research & Development,Research Scientist,4449,Medium,Yes,No,13,3,3
+31,26-35,Research & Development,Laboratory Technician,2218,Low,No,No,4,1,3
+39,36-45,Research & Development,Manager,19197,Very High,Yes,No,21,3,3
+56,55+,Sales,Sales Executive,13212,Very High,No,No,7,1,2
+30,26-35,Sales,Sales Executive,6577,High,No,No,5,3,3
+41,36-45,Sales,Sales Executive,8392,High,No,No,10,1,3
+28,26-35,Research & Development,Laboratory Technician,4558,Medium,No,No,10,1,3
+25,18-25,Research & Development,Laboratory Technician,4031,Medium,No,Yes,2,1,3
+52,46-55,Research & Development,Manufacturing Director,7969,High,Yes,No,5,3,3
+45,36-45,Research & Development,Research Scientist,2654,Low,No,No,2,4,2
+52,46-55,Research & Development,Manager,16555,Very High,No,No,5,4,1
+42,36-45,Research & Development,Research Scientist,4556,Medium,No,No,5,3,3
+30,26-35,Research & Development,Manufacturing Director,6091,High,No,No,5,4,3
+60,55+,Research & Development,Manager,19566,Very High,No,No,29,1,1
+46,46-55,Research & Development,Manufacturing Director,4810,Medium,No,No,10,3,2
+42,36-45,Research & Development,Healthcare Representative,4523,Medium,No,No,6,4,4
+24,18-25,Sales,Sales Representative,3202,Medium,Yes,Yes,5,2,3
+34,26-35,Sales,Sales Representative,2351,Low,No,Yes,2,3,2
+38,36-45,Research & Development,Laboratory Technician,1702,Low,Yes,No,1,4,3
+40,36-45,Sales,Manager,18041,Very High,No,No,20,3,3
+26,26-35,Research & Development,Research Scientist,2886,Low,No,No,3,4,1
+30,26-35,Research & Development,Laboratory Technician,2097,Low,No,No,5,4,1
+29,26-35,Research & Development,Research Director,11935,Very High,No,No,10,3,3
+29,26-35,Research & Development,Research Scientist,2546,Low,No,Yes,2,2,4
+19,18-25,Human Resources,Human Resources,2564,Low,No,Yes,1,4,4
+30,26-35,Sales,Sales Executive,8412,High,No,No,9,1,3
+57,55+,Sales,Manager,14118,Very High,No,No,1,4,2
+50,46-55,Research & Development,Manager,17046,Very High,No,No,27,3,3
+30,26-35,Research & Development,Laboratory Technician,2564,Low,No,No,11,4,2
+60,55+,Sales,Sales Executive,10266,Very High,No,No,18,1,4
+47,46-55,Research & Development,Manufacturing Director,5070,Medium,No,No,5,4,3
+46,46-55,Research & Development,Research Director,17861,Very High,No,No,3,3,1
+35,26-35,Research & Development,Laboratory Technician,4230,Medium,No,No,5,3,3
+54,46-55,Research & Development,Laboratory Technician,3780,Medium,No,No,1,3,3
+34,26-35,Research & Development,Research Scientist,2768,Low,No,No,7,3,3
+46,46-55,Sales,Sales Executive,9071,High,Yes,No,3,4,3
+31,26-35,Research & Development,Manufacturing Director,10648,Very High,No,No,13,2,4
+33,26-35,Research & Development,Manager,13610,Very High,Yes,Yes,7,3,4
+33,26-35,Research & Development,Laboratory Technician,3408,Medium,No,Yes,4,4,3
+30,26-35,Sales,Sales Representative,2983,Low,No,No,3,2,3
+35,26-35,Research & Development,Healthcare Representative,7632,High,Yes,No,8,3,3
+31,26-35,Research & Development,Healthcare Representative,9824,High,No,Yes,1,3,3
+34,26-35,Human Resources,Human Resources,9950,High,Yes,Yes,3,1,3
+42,36-45,Research & Development,Laboratory Technician,2093,Low,No,No,2,3,3
+36,36-45,Sales,Sales Executive,9980,High,No,No,10,4,2
+22,18-25,Research & Development,Laboratory Technician,3894,Medium,No,Yes,2,3,3
+48,46-55,Sales,Sales Executive,4051,Medium,No,No,9,4,3
+55,46-55,Sales,Manager,16835,Very High,No,No,10,2,3
+41,36-45,Sales,Sales Executive,6230,High,No,No,14,4,3
+35,26-35,Sales,Sales Executive,4717,Medium,No,No,11,3,3
+40,36-45,Research & Development,Manufacturing Director,13237,Very High,No,No,20,3,3
+39,36-45,Research & Development,Laboratory Technician,3755,Medium,No,No,8,3,3
+31,26-35,Sales,Sales Executive,6582,High,Yes,No,6,4,4
+42,36-45,Research & Development,Manufacturing Director,7406,High,Yes,No,10,1,2
+45,36-45,Sales,Sales Executive,4805,Medium,No,No,8,2,4
+26,26-35,Human Resources,Human Resources,2741,Low,Yes,Yes,7,3,2
+29,26-35,Research & Development,Manufacturing Director,4262,Medium,No,No,3,4,4
+33,26-35,Research & Development,Research Director,16184,Very High,No,No,6,3,3
+31,26-35,Sales,Manager,11557,Very High,No,No,5,4,2
+18,,Sales,Sales Representative,1878,Low,Yes,Yes,0,2,3
+40,36-45,Sales,Sales Executive,10932,Very High,No,No,1,1,3
+41,36-45,Research & Development,Healthcare Representative,6811,High,Yes,No,8,3,3
+26,26-35,Sales,Sales Executive,4306,Medium,No,No,0,3,3
+35,26-35,Sales,Sales Executive,4859,Medium,No,No,5,3,3
+34,26-35,Sales,Sales Executive,5337,Medium,No,No,10,4,3
+26,26-35,Research & Development,Laboratory Technician,2340,Low,Yes,Yes,1,4,1
+37,36-45,Research & Development,Manufacturing Director,7491,High,No,No,6,4,4
+46,46-55,Research & Development,Healthcare Representative,10527,Very High,No,No,2,3,2
+41,36-45,Sales,Manager,16595,Very High,No,No,18,1,3
+37,36-45,Sales,Sales Executive,8834,High,No,No,9,2,3
+52,46-55,Research & Development,Research Scientist,5577,Medium,Yes,No,10,1,3
+32,26-35,Sales,Sales Executive,4707,Medium,No,Yes,4,3,3
+24,18-25,Sales,Sales Representative,2400,Low,No,No,2,4,3
+38,36-45,Research & Development,Healthcare Representative,9824,High,No,No,1,3,3
+37,36-45,Research & Development,Manufacturing Director,6447,High,No,No,6,2,2
+49,46-55,Research & Development,Research Director,19502,Very High,Yes,No,31,3,3
+24,18-25,Research & Development,Research Scientist,2725,Low,Yes,No,6,4,3
+26,26-35,Sales,Sales Executive,6272,High,No,No,5,2,4
+24,18-25,Research & Development,Laboratory Technician,2127,Low,No,No,1,2,3
+50,46-55,Human Resources,Manager,18200,Very High,No,No,32,2,3
+25,18-25,Sales,Sales Representative,2096,Low,No,No,7,3,3
+24,18-25,Research & Development,Laboratory Technician,2886,Low,Yes,Yes,6,3,3
+30,26-35,Sales,Sales Representative,2033,Low,No,Yes,1,1,4
+34,26-35,Research & Development,Research Scientist,3622,Medium,Yes,No,6,4,3
+31,26-35,Sales,Sales Executive,4233,Medium,No,Yes,3,1,1
+35,26-35,Research & Development,Laboratory Technician,3681,Medium,No,No,3,4,3
+31,26-35,Sales,Sales Executive,5460,Medium,No,No,7,4,4
+27,26-35,Research & Development,Research Scientist,2187,Low,No,No,5,3,2
+37,36-45,Sales,Sales Executive,9602,High,Yes,No,3,3,2
+20,18-25,Research & Development,Research Scientist,2836,Low,No,No,1,2,4
+42,36-45,Research & Development,Healthcare Representative,4089,Medium,No,No,10,4,3
+43,36-45,Research & Development,Research Director,16627,Very High,Yes,No,1,4,2
+38,36-45,Research & Development,Research Scientist,2619,Low,No,No,0,1,2
+43,36-45,Research & Development,Laboratory Technician,5679,Medium,Yes,No,8,3,3
+48,46-55,Research & Development,Manager,15402,Very High,No,No,3,1,1
+44,36-45,Human Resources,Human Resources,5985,Medium,No,No,2,3,4
+34,26-35,Sales,Sales Representative,2579,Low,Yes,No,8,3,3
+27,26-35,Sales,Sales Representative,3041,Medium,No,Yes,4,1,3
+21,18-25,Sales,Sales Representative,3447,Medium,No,No,3,3,3
+44,36-45,Research & Development,Manager,19513,Very High,Yes,No,2,4,4
+22,18-25,Research & Development,Research Scientist,2773,Low,No,No,2,3,3
+33,26-35,Sales,Sales Executive,7104,High,No,No,5,3,3
+32,26-35,Research & Development,Research Scientist,6322,High,Yes,No,6,4,2
+30,26-35,Research & Development,Research Scientist,2083,Low,No,No,1,3,3
+53,46-55,Sales,Sales Executive,8381,High,No,No,14,1,4
+34,26-35,Research & Development,Research Scientist,2691,Low,No,No,10,4,2
+45,36-45,Sales,Sales Executive,4286,Medium,No,Yes,1,1,3
+26,26-35,Research & Development,Laboratory Technician,2659,Low,Yes,No,3,4,3
+37,36-45,Research & Development,Manufacturing Director,9434,High,No,No,10,3,3
+29,26-35,Sales,Sales Executive,5561,Medium,No,No,6,3,2
+35,26-35,Research & Development,Research Scientist,6646,High,No,No,17,4,3
+33,26-35,Research & Development,Healthcare Representative,7725,High,No,No,13,4,1
+54,46-55,Human Resources,Human Resources,10725,Very High,No,No,9,2,4
+36,36-45,Research & Development,Manufacturing Director,8847,High,Yes,No,3,2,3
+27,26-35,Research & Development,Research Scientist,2045,Low,No,No,4,4,3
+20,18-25,Research & Development,Research Scientist,1009,Low,Yes,Yes,1,3,3
+33,26-35,Research & Development,Research Scientist,3348,Medium,Yes,Yes,10,1,3
+35,26-35,Research & Development,Laboratory Technician,1281,Low,No,No,1,3,3
+23,18-25,Research & Development,Research Scientist,2819,Low,No,No,3,1,4
+25,18-25,Sales,Sales Executive,4851,Medium,No,No,3,2,3
+38,36-45,Sales,Sales Executive,4028,Medium,No,No,7,4,3
+29,26-35,Research & Development,Research Scientist,2720,Low,No,No,10,4,3
+48,46-55,Sales,Sales Executive,8120,High,No,No,2,2,3
+27,26-35,Sales,Sales Executive,4647,Medium,Yes,No,6,4,3
+37,36-45,Research & Development,Research Scientist,4680,Medium,No,No,1,4,3
+50,46-55,Research & Development,Laboratory Technician,3221,Medium,Yes,No,20,3,3
+34,26-35,Research & Development,Healthcare Representative,8621,High,No,No,8,2,4
+24,18-25,Sales,Sales Executive,4577,Medium,No,Yes,2,3,3
+39,36-45,Research & Development,Healthcare Representative,4553,Medium,No,No,20,3,3
+32,26-35,Sales,Sales Executive,5396,Medium,No,No,10,4,2
+50,46-55,Sales,Sales Executive,6796,High,Yes,Yes,4,3,3
+38,36-45,Research & Development,Healthcare Representative,7625,High,No,No,9,4,2
+27,26-35,Research & Development,Manufacturing Director,7412,High,No,No,9,1,3
+32,26-35,Research & Development,Research Director,11159,Very High,No,No,7,4,3
+47,46-55,Sales,Sales Executive,4960,Medium,No,No,7,1,3
+40,36-45,Sales,Sales Executive,10475,Very High,Yes,No,18,1,3
+53,46-55,Research & Development,Research Director,14814,Very High,No,No,5,3,3
+41,36-45,Human Resources,Manager,19141,Very High,No,No,21,4,2
+60,55+,Sales,Sales Executive,5405,Medium,No,No,2,1,3
+27,26-35,Research & Development,Manufacturing Director,8793,High,No,No,9,1,2
+41,36-45,Human Resources,Manager,19189,Very High,No,No,22,3,3
+50,46-55,Sales,Sales Representative,3875,Medium,No,No,2,2,3
+28,26-35,Research & Development,Research Scientist,2216,Low,Yes,Yes,7,2,3
+36,36-45,Research & Development,Research Director,11713,Very High,No,No,8,1,3
+38,36-45,Research & Development,Manufacturing Director,7861,High,Yes,No,1,3,4
+44,36-45,Research & Development,Laboratory Technician,3708,Medium,No,No,5,3,3
+47,46-55,Sales,Sales Executive,13770,Very High,Yes,No,22,3,2
+30,26-35,Sales,Sales Executive,5304,Medium,No,No,8,4,2
+29,26-35,Sales,Sales Representative,2642,Low,No,No,1,3,3
+42,36-45,Research & Development,Research Scientist,2759,Low,Yes,Yes,2,3,3
+43,36-45,Sales,Sales Executive,6804,High,No,No,2,4,3
+34,26-35,Research & Development,Healthcare Representative,6142,High,No,No,5,3,3
+23,18-25,Research & Development,Laboratory Technician,2500,Low,No,No,4,1,4
+39,36-45,Human Resources,Human Resources,6389,High,No,No,8,2,1
+56,55+,Research & Development,Healthcare Representative,11103,Very High,No,No,10,4,2
+40,36-45,Research & Development,Research Scientist,2342,Low,Yes,No,4,4,2
+27,26-35,Research & Development,Healthcare Representative,6811,High,No,No,7,1,1
+29,26-35,Sales,Sales Representative,2297,Low,No,No,2,2,3
+53,46-55,Research & Development,Laboratory Technician,2450,Low,No,No,2,4,3
+35,26-35,Research & Development,Healthcare Representative,5093,Medium,No,No,1,1,4
+32,26-35,Research & Development,Laboratory Technician,5309,Medium,No,No,10,4,3
+38,36-45,Research & Development,Research Scientist,3057,Medium,Yes,No,1,3,1
+34,26-35,Research & Development,Manufacturing Director,5121,Medium,No,No,0,1,3
+52,46-55,Sales,Manager,16856,Very High,No,No,34,1,4
+33,26-35,Research & Development,Research Scientist,2686,Low,Yes,Yes,10,4,2
+25,18-25,Sales,Sales Executive,6180,High,No,No,6,4,2
+45,36-45,Sales,Sales Representative,6632,High,No,No,8,3,3
+23,18-25,Research & Development,Research Scientist,3505,Medium,No,No,2,3,3
+47,46-55,Sales,Sales Executive,6397,High,Yes,Yes,5,3,3
+34,26-35,Sales,Sales Executive,6274,High,No,No,6,4,3
+55,46-55,Research & Development,Manager,19859,Very High,Yes,Yes,5,1,3
+36,36-45,Sales,Sales Executive,7587,High,No,No,10,1,3
+52,46-55,Research & Development,Research Scientist,4258,Medium,No,No,4,4,3
+26,26-35,Research & Development,Laboratory Technician,4364,Medium,No,No,2,4,3
+29,26-35,Research & Development,Healthcare Representative,4335,Medium,No,No,8,3,2
+26,26-35,Sales,Sales Executive,5326,Medium,No,Yes,4,1,2
+34,26-35,Research & Development,Research Scientist,3280,Medium,No,No,4,4,3
+54,46-55,Research & Development,Manufacturing Director,5485,Medium,Yes,No,5,1,3
+27,26-35,Sales,Sales Executive,4342,Medium,No,No,4,4,3
+37,36-45,Research & Development,Research Scientist,2782,Low,Yes,No,5,1,2
+38,36-45,Research & Development,Manufacturing Director,5980,Medium,Yes,No,15,1,3
+34,26-35,Research & Development,Research Scientist,4381,Medium,No,No,6,1,3
+35,26-35,Sales,Sales Representative,2572,Low,No,No,3,4,2
+30,26-35,Research & Development,Laboratory Technician,3833,Medium,No,No,2,3,3
+40,36-45,Research & Development,Healthcare Representative,4244,Medium,No,No,8,2,3
+34,26-35,Sales,Sales Executive,6500,High,No,No,3,1,3
+42,36-45,Research & Development,Manager,18430,Very High,No,No,24,4,2
+23,18-25,Research & Development,Laboratory Technician,1601,Low,Yes,Yes,0,1,3
+24,18-25,Research & Development,Laboratory Technician,2694,Low,No,No,1,2,3
+52,46-55,Research & Development,Laboratory Technician,3149,Medium,No,No,5,3,3
+50,46-55,Research & Development,Research Director,17639,Very High,No,No,4,3,3
+29,26-35,Research & Development,Laboratory Technician,2319,Low,Yes,Yes,1,1,3
+33,26-35,Research & Development,Research Director,11691,Very High,No,No,13,3,4
+33,26-35,Sales,Sales Executive,5324,Medium,No,Yes,3,1,3
+47,46-55,Research & Development,Manager,16752,Very High,Yes,No,26,4,2
+36,36-45,Research & Development,Manufacturing Director,5228,Medium,No,No,9,2,3
+29,26-35,Research & Development,Research Scientist,2700,Low,No,No,10,3,3
+58,55+,Research & Development,Research Director,19246,Very High,Yes,Yes,31,2,3
+35,26-35,Research & Development,Research Scientist,2506,Low,No,No,2,3,3
+42,36-45,Research & Development,Manufacturing Director,6062,High,Yes,No,4,4,3
+28,26-35,Research & Development,Research Scientist,4382,Medium,No,Yes,2,3,2
+36,36-45,Human Resources,Human Resources,2143,Low,No,No,5,2,3
+32,26-35,Research & Development,Manufacturing Director,6162,High,No,No,14,3,3
+40,36-45,Research & Development,Laboratory Technician,5094,Medium,No,No,1,3,3
+30,26-35,Research & Development,Manufacturing Director,6877,High,Yes,No,0,4,2
+45,36-45,Research & Development,Research Scientist,2274,Low,No,No,1,3,3
+42,36-45,Research & Development,Manufacturing Director,4434,Medium,No,No,9,2,2
+38,36-45,Research & Development,Healthcare Representative,6288,High,No,No,4,1,2
+34,26-35,Research & Development,Research Scientist,2553,Low,No,No,5,4,3
+49,46-55,Sales,Sales Executive,7654,High,No,Yes,9,4,4
+55,46-55,Sales,Sales Executive,5160,Medium,No,Yes,9,4,2
+43,36-45,Research & Development,Research Director,17159,Very High,No,No,4,1,3
+27,26-35,Research & Development,Research Director,12808,Very High,Yes,No,9,4,3
+35,26-35,Research & Development,Manufacturing Director,10221,Very High,No,No,8,3,4
+28,26-35,Sales,Sales Executive,4779,Medium,Yes,No,8,2,3
+34,26-35,Human Resources,Human Resources,3737,Medium,No,No,3,4,1
+26,26-35,Research & Development,Research Scientist,2366,Low,Yes,Yes,8,3,3
+27,26-35,Research & Development,Research Scientist,1706,Low,No,No,0,4,2
+51,46-55,Sales,Manager,16307,Very High,No,No,20,3,2
+44,36-45,Research & Development,Healthcare Representative,5933,Medium,No,No,5,2,2
+25,18-25,Research & Development,Research Scientist,3424,Medium,No,No,4,1,2
+33,26-35,Sales,Sales Executive,4037,Medium,No,No,9,1,3
+35,26-35,Research & Development,Research Scientist,2559,Low,No,No,6,1,2
+36,36-45,Sales,Sales Executive,6201,High,Yes,No,18,4,2
+32,26-35,Sales,Sales Executive,4403,Medium,No,No,5,4,2
+30,26-35,Research & Development,Research Scientist,3761,Medium,No,No,5,4,2
+53,46-55,Sales,Sales Executive,10934,Very High,Yes,No,5,4,3
+45,36-45,Sales,Sales Executive,10761,Very High,Yes,No,5,1,3
+32,26-35,Research & Development,Research Scientist,5175,Medium,No,No,5,3,2
+52,46-55,Research & Development,Manufacturing Director,13826,Very High,No,No,9,4,3
+37,36-45,Sales,Sales Executive,6334,High,No,No,1,3,3
+28,26-35,Human Resources,Human Resources,4936,Medium,No,No,5,4,3
+22,18-25,Research & Development,Manufacturing Director,4775,Medium,No,No,2,4,1
+44,36-45,Research & Development,Laboratory Technician,2818,Low,Yes,No,3,4,2
+42,36-45,Research & Development,Research Scientist,2515,Low,Yes,No,2,4,3
+36,36-45,Human Resources,Human Resources,2342,Low,No,No,5,1,3
+25,18-25,Sales,Sales Executive,4194,Medium,Yes,No,5,1,3
+35,26-35,Research & Development,Manufacturing Director,10685,Very High,Yes,No,17,3,3
+35,26-35,Research & Development,Research Scientist,2022,Low,Yes,Yes,10,2,2
+32,26-35,Research & Development,Laboratory Technician,2314,Low,No,No,3,4,3
+25,18-25,Sales,Sales Executive,4256,Medium,No,No,5,1,4
+49,46-55,Research & Development,Research Scientist,3580,Medium,No,No,4,1,3
+24,18-25,Research & Development,Laboratory Technician,3162,Medium,No,No,5,4,2
+32,26-35,Sales,Sales Executive,6524,High,No,No,10,2,3
+38,36-45,Sales,Sales Representative,2899,Low,No,No,2,2,3
+42,36-45,Research & Development,Laboratory Technician,5231,Medium,Yes,No,5,4,2
+31,26-35,Research & Development,Research Scientist,2356,Low,Yes,No,6,4,3
+29,26-35,Sales,Sales Representative,2800,Low,Yes,Yes,3,3,3
+53,46-55,Sales,Sales Executive,11836,Very High,No,No,2,4,3
+35,26-35,Research & Development,Manufacturing Director,10903,Very High,No,No,13,2,3
+37,36-45,Sales,Sales Representative,2973,Low,No,No,5,4,3
+53,46-55,Research & Development,Research Director,14275,Very High,No,No,12,4,3
+43,36-45,Research & Development,Healthcare Representative,5562,Medium,No,No,5,4,2
+47,46-55,Sales,Sales Executive,4537,Medium,Yes,No,7,4,3
+37,36-45,Sales,Sales Executive,7642,High,Yes,No,10,2,3
+50,46-55,Research & Development,Manager,17924,Very High,No,No,31,1,3
+39,36-45,Human Resources,Human Resources,5204,Medium,No,No,5,4,3
+33,26-35,Human Resources,Human Resources,2277,Low,Yes,No,4,2,4
+32,26-35,Research & Development,Laboratory Technician,2795,Low,Yes,Yes,1,4,1
+29,26-35,Research & Development,Laboratory Technician,2532,Low,No,No,4,4,3
+44,36-45,Research & Development,Research Scientist,2559,Low,Yes,No,8,1,3
+28,26-35,Sales,Sales Executive,4908,Medium,No,No,4,4,3
+58,55+,Research & Development,Laboratory Technician,2380,Low,Yes,Yes,1,4,2
+43,36-45,Research & Development,Manufacturing Director,4765,Medium,No,No,1,2,4
+20,18-25,Sales,Sales Representative,2044,Low,No,Yes,2,3,2
+21,18-25,Research & Development,Research Scientist,2693,Low,No,Yes,1,4,2
+36,36-45,Research & Development,Healthcare Representative,6586,High,Yes,No,16,4,2
+47,46-55,Sales,Sales Representative,3294,Medium,Yes,No,3,4,2
+22,18-25,Research & Development,Manufacturing Director,4171,Medium,Yes,Yes,3,3,4
+41,36-45,Research & Development,Laboratory Technician,2778,Low,Yes,Yes,7,4,2
+28,26-35,Research & Development,Research Scientist,2377,Low,No,No,2,3,3
+39,36-45,Research & Development,Laboratory Technician,2404,Low,Yes,Yes,2,1,1
+27,26-35,Research & Development,Research Scientist,2318,Low,No,No,1,3,3
+34,26-35,Research & Development,Laboratory Technician,2008,Low,No,No,1,2,3
+42,36-45,Sales,Sales Executive,6244,High,No,No,5,3,3
+33,26-35,Research & Development,Research Scientist,2799,Low,Yes,No,3,1,3
+58,55+,Research & Development,Healthcare Representative,10552,Very High,Yes,No,6,2,3
+31,26-35,Sales,Sales Representative,2329,Low,No,No,7,3,4
+35,26-35,Research & Development,Healthcare Representative,4014,Medium,Yes,No,10,4,1
+49,46-55,Research & Development,Laboratory Technician,7403,High,No,No,26,2,2
+48,46-55,Research & Development,Research Scientist,2259,Low,No,No,0,3,2
+31,26-35,Sales,Sales Executive,6932,High,No,No,9,3,2
+36,36-45,Research & Development,Research Scientist,4678,Medium,No,No,6,4,3
+38,36-45,Research & Development,Research Director,13582,Very High,No,No,15,1,3
+32,26-35,Research & Development,Laboratory Technician,2332,Low,No,No,3,2,3
+25,18-25,Sales,Sales Representative,2413,Low,Yes,Yes,1,2,3
+40,36-45,Sales,Sales Executive,9705,High,No,No,1,2,2
+26,26-35,Sales,Sales Executive,4294,Medium,No,No,7,1,3
+41,36-45,Research & Development,Laboratory Technician,4721,Medium,Yes,No,18,1,3
+36,36-45,Research & Development,Laboratory Technician,2519,Low,No,No,11,3,3
+19,18-25,Sales,Sales Representative,2121,Low,Yes,Yes,1,2,4
+20,18-25,Research & Development,Laboratory Technician,2973,Low,No,Yes,1,1,3
+31,26-35,Research & Development,Healthcare Representative,5855,Medium,Yes,No,9,4,1
+40,36-45,Research & Development,Research Scientist,3617,Medium,Yes,No,1,2,3
+32,26-35,Research & Development,Manufacturing Director,6725,High,No,No,8,1,4
+36,36-45,Sales,Sales Executive,10325,Very High,Yes,Yes,16,4,3
+33,26-35,Research & Development,Healthcare Representative,6949,High,No,No,5,4,3
+37,36-45,Sales,Sales Executive,10609,Very High,No,Yes,14,3,1
+45,36-45,Research & Development,Laboratory Technician,4447,Medium,No,No,9,2,2
+29,26-35,Sales,Sales Representative,2157,Low,No,No,3,4,3
+35,26-35,Sales,Sales Executive,4601,Medium,No,No,5,3,3
+52,46-55,Research & Development,Manager,17099,Very High,No,No,9,4,2
+58,55+,Research & Development,Research Scientist,2479,Low,No,Yes,1,3,3
+53,46-55,Sales,Manager,14852,Very High,No,No,17,3,4
+30,26-35,Sales,Sales Executive,7264,High,No,No,8,3,4
+38,36-45,Sales,Sales Executive,5666,Medium,Yes,No,5,4,3
+35,26-35,Sales,Sales Executive,7823,High,No,No,10,4,3
+39,36-45,Sales,Sales Executive,7880,High,No,No,8,3,3
+40,36-45,Sales,Sales Executive,13194,Very High,Yes,Yes,1,2,2
+47,46-55,Research & Development,Manufacturing Director,5067,Medium,Yes,No,19,3,4
+36,36-45,Sales,Sales Executive,5079,Medium,No,No,7,4,3
+31,26-35,Research & Development,Research Scientist,2321,Low,Yes,Yes,3,1,3
+33,26-35,Sales,Manager,17444,Very High,No,No,10,3,3
+29,26-35,Research & Development,Research Scientist,2404,Low,Yes,Yes,0,1,3
+33,26-35,Research & Development,Research Scientist,3452,Medium,No,No,3,4,3
+45,36-45,Research & Development,Laboratory Technician,2270,Low,No,No,5,4,3
+50,46-55,Research & Development,Research Director,17399,Very High,No,No,5,4,2
+33,26-35,Research & Development,Healthcare Representative,5488,Medium,Yes,No,6,2,3
+41,36-45,Research & Development,Research Director,19419,Very High,No,No,18,3,4
+27,26-35,Research & Development,Laboratory Technician,2811,Low,No,No,2,2,3
+45,36-45,Research & Development,Laboratory Technician,3633,Medium,Yes,No,9,1,3
+47,46-55,Sales,Sales Executive,4163,Medium,Yes,No,9,4,3
+30,26-35,Research & Development,Research Scientist,2132,Low,Yes,Yes,5,3,3
+50,46-55,Research & Development,Manufacturing Director,13973,Very High,Yes,No,12,3,3
+38,36-45,Research & Development,Research Scientist,2684,Low,No,No,2,3,2
+46,46-55,Research & Development,Manufacturing Director,10845,Very High,No,No,8,3,3
+24,18-25,Research & Development,Manufacturing Director,4377,Medium,No,No,4,3,3
+35,26-35,Research & Development,Laboratory Technician,3743,Medium,Yes,Yes,4,2,1
+31,26-35,Research & Development,Manufacturing Director,4148,Medium,No,No,4,1,3
+18,,Research & Development,Research Scientist,1051,Low,No,No,0,4,3
+54,46-55,Research & Development,Manufacturing Director,10739,Very High,No,No,10,3,3
+35,26-35,Research & Development,Healthcare Representative,10388,Very High,Yes,No,16,3,2
+30,26-35,Research & Development,Research Director,11416,Very High,Yes,No,8,1,2
+20,18-25,Research & Development,Research Scientist,2600,Low,Yes,Yes,1,1,3
+30,26-35,Research & Development,Laboratory Technician,2422,Low,No,Yes,3,2,3
+26,26-35,Research & Development,Manufacturing Director,5472,Medium,No,No,8,4,3
+22,18-25,Research & Development,Laboratory Technician,2451,Low,No,No,4,1,2
+48,46-55,Research & Development,Healthcare Representative,4240,Medium,No,No,2,3,3
+48,46-55,Research & Development,Healthcare Representative,10999,Very High,No,No,15,3,3
+41,36-45,Research & Development,Manufacturing Director,5003,Medium,No,No,2,3,3
+39,36-45,Research & Development,Manufacturing Director,12742,Very High,No,No,21,4,3
+27,26-35,Research & Development,Manufacturing Director,4227,Medium,No,No,3,4,3
+35,26-35,Research & Development,Laboratory Technician,3917,Medium,No,No,3,4,2
+42,36-45,Sales,Manager,18303,Very High,No,No,1,3,4
+50,46-55,Research & Development,Laboratory Technician,2380,Low,No,No,1,4,3
+59,55+,Research & Development,Manufacturing Director,13726,Very High,Yes,No,5,4,3
+37,36-45,Research & Development,Healthcare Representative,4777,Medium,No,Yes,1,2,1
+55,46-55,Research & Development,Healthcare Representative,6385,High,Yes,No,8,2,3
+41,36-45,Research & Development,Research Director,19973,Very High,No,No,21,3,3
+38,36-45,Sales,Sales Executive,6861,High,Yes,No,1,4,3
+26,26-35,Sales,Sales Executive,4969,Medium,No,Yes,2,1,3
+52,46-55,Sales,Manager,19845,Very High,No,Yes,32,4,3
+44,36-45,Sales,Sales Executive,13320,Very High,Yes,No,12,4,3
+50,46-55,Sales,Sales Executive,6347,High,No,No,18,3,3
+36,36-45,Research & Development,Laboratory Technician,2743,Low,No,Yes,17,1,3
+39,36-45,Research & Development,Manufacturing Director,10880,Very High,Yes,No,21,1,3
+33,26-35,Sales,Sales Representative,2342,Low,No,No,2,4,2
+45,36-45,Sales,Manager,17650,Very High,No,No,9,4,4
+32,26-35,Research & Development,Laboratory Technician,4025,Medium,No,No,8,3,3
+34,26-35,Sales,Sales Executive,9725,High,No,No,15,4,2
+59,55+,Sales,Manager,11904,Very High,Yes,No,6,4,1
+45,36-45,Human Resources,Human Resources,2177,Low,No,No,6,2,3
+53,46-55,Sales,Sales Executive,7525,High,No,No,15,2,3
+36,36-45,Research & Development,Laboratory Technician,4834,Medium,No,Yes,1,3,2
+26,26-35,Research & Development,Research Scientist,2042,Low,Yes,Yes,3,1,3
+34,26-35,Sales,Sales Representative,2220,Low,Yes,No,1,3,3
+28,26-35,Sales,Sales Representative,1052,Low,No,No,1,2,3
+38,36-45,Research & Development,Research Scientist,2821,Low,No,No,2,3,3
+50,46-55,Research & Development,Research Director,19237,Very High,Yes,No,8,3,2
+37,36-45,Research & Development,Healthcare Representative,4107,Medium,No,No,4,2,2
+40,36-45,Sales,Sales Executive,8396,High,No,No,7,1,2
+26,26-35,Research & Development,Research Scientist,2007,Low,No,No,5,3,3
+46,46-55,Research & Development,Research Director,19627,Very High,No,No,2,4,3
+54,46-55,Sales,Sales Executive,10686,Very High,No,No,9,3,3
+56,55+,Research & Development,Research Scientist,2942,Low,No,No,5,3,3
+36,36-45,Research & Development,Manufacturing Director,8858,High,No,No,14,4,2
+55,46-55,Research & Development,Manager,16756,Very High,No,No,9,1,4
+43,36-45,Sales,Sales Executive,10798,Very High,No,No,1,4,3
+20,18-25,Sales,Sales Representative,2323,Low,Yes,Yes,2,4,3
+21,18-25,Research & Development,Laboratory Technician,1416,Low,No,Yes,1,1,2
+46,46-55,Research & Development,Research Scientist,4615,Medium,Yes,No,16,1,3
+51,46-55,Research & Development,Research Scientist,2461,Low,Yes,Yes,10,3,4
+28,26-35,Research & Development,Healthcare Representative,8722,High,No,Yes,10,1,2
+26,26-35,Research & Development,Laboratory Technician,3955,Medium,No,No,5,1,3
+30,26-35,Research & Development,Manufacturing Director,9957,High,No,No,6,1,2
+41,36-45,Research & Development,Research Scientist,3376,Medium,No,No,10,3,3
+38,36-45,Research & Development,Healthcare Representative,8823,High,No,No,19,3,2
+40,36-45,Research & Development,Healthcare Representative,10322,Very High,No,No,11,4,3
+27,26-35,Research & Development,Laboratory Technician,4621,Medium,No,No,3,3,3
+55,46-55,Research & Development,Manufacturing Director,10976,Very High,No,No,3,2,3
+28,26-35,Research & Development,Research Scientist,3660,Medium,No,No,8,3,4
+44,36-45,Human Resources,Human Resources,10482,Very High,No,Yes,20,1,3
+33,26-35,Research & Development,Healthcare Representative,7119,High,No,No,3,4,3
+35,26-35,Sales,Sales Executive,9582,High,Yes,Yes,8,1,3
+33,26-35,Research & Development,Research Scientist,4508,Medium,No,Yes,13,3,3
+28,26-35,Research & Development,Laboratory Technician,2207,Low,No,No,4,3,2
+34,26-35,Research & Development,Healthcare Representative,7756,High,No,No,6,4,2
+37,36-45,Sales,Sales Executive,6694,High,Yes,No,1,4,3
+25,18-25,Research & Development,Laboratory Technician,3691,Medium,Yes,Yes,7,4,4
+26,26-35,Research & Development,Laboratory Technician,2377,Low,No,Yes,1,3,2
+33,26-35,Research & Development,Research Scientist,2313,Low,Yes,Yes,2,2,3
+42,36-45,Research & Development,Manager,17665,Very High,No,No,22,1,3
+28,26-35,Research & Development,Laboratory Technician,2596,Low,No,Yes,1,2,3
+50,46-55,Sales,Sales Executive,4728,Medium,Yes,Yes,0,3,3
+33,26-35,Sales,Sales Executive,4302,Medium,No,No,3,2,3
+34,26-35,Research & Development,Research Scientist,2979,Low,No,No,0,4,3
+48,46-55,Research & Development,Manager,16885,Very High,No,No,5,4,2
+45,36-45,Sales,Sales Executive,5593,Medium,No,No,15,3,3
+52,46-55,Research & Development,Healthcare Representative,10445,Very High,No,No,8,2,3
+38,36-45,Sales,Sales Executive,8740,High,Yes,No,8,3,3
+29,26-35,Research & Development,Research Scientist,2514,Low,No,No,7,4,3
+28,26-35,Research & Development,Manufacturing Director,7655,High,No,No,9,2,2
+46,46-55,Sales,Manager,17465,Very High,No,No,12,3,3
+38,36-45,Sales,Sales Executive,7351,High,No,No,1,2,3
+43,36-45,Research & Development,Manufacturing Director,10820,Very High,No,No,8,1,3
+39,36-45,Research & Development,Healthcare Representative,12169,Very High,No,Yes,18,4,3
+40,36-45,Research & Development,Research Director,19626,Very High,No,No,20,3,4
+21,18-25,Research & Development,Research Scientist,2070,Low,Yes,No,2,2,4
+39,36-45,Research & Development,Laboratory Technician,6782,High,No,No,5,2,2
+36,36-45,Research & Development,Manufacturing Director,7779,High,No,No,11,4,3
+31,26-35,Sales,Sales Representative,2791,Low,No,No,2,4,3
+28,26-35,Research & Development,Research Scientist,3201,Medium,No,No,5,2,1
+35,26-35,Sales,Sales Executive,4968,Medium,No,No,5,4,3
+49,46-55,Sales,Sales Executive,13120,Very High,No,No,9,2,3
+34,26-35,Research & Development,Manufacturing Director,4033,Medium,No,No,3,3,2
+29,26-35,Research & Development,Research Scientist,3291,Medium,No,No,7,2,2
+42,36-45,Research & Development,Laboratory Technician,4272,Medium,No,No,1,4,3
+29,26-35,Research & Development,Manufacturing Director,5056,Medium,Yes,No,10,4,2
+38,36-45,Human Resources,Human Resources,2844,Low,No,No,7,3,4
+28,26-35,Research & Development,Research Scientist,2703,Low,Yes,No,3,3,3
+18,,Research & Development,Laboratory Technician,1904,Low,No,Yes,0,3,3
+33,26-35,Sales,Sales Executive,8224,High,Yes,Yes,5,1,3
+41,36-45,Research & Development,Laboratory Technician,4766,Medium,Yes,No,1,4,3
+31,26-35,Research & Development,Laboratory Technician,2610,Low,No,Yes,2,3,2
+37,36-45,Research & Development,Healthcare Representative,5731,Medium,No,No,6,4,3
+27,26-35,Research & Development,Research Scientist,2539,Low,No,No,4,3,3
+34,26-35,Sales,Sales Executive,5714,Medium,No,No,6,3,2
+35,26-35,Human Resources,Human Resources,4323,Medium,No,No,5,3,1
+29,26-35,Sales,Sales Executive,7336,High,No,Yes,11,1,1
+40,36-45,Research & Development,Research Director,13499,Very High,No,No,18,3,2
+42,36-45,Sales,Sales Executive,13758,Very High,Yes,Yes,21,1,2
+42,36-45,Sales,Sales Executive,5155,Medium,No,No,6,1,4
+35,26-35,Research & Development,Laboratory Technician,2258,Low,No,No,8,3,3
+24,18-25,Research & Development,Laboratory Technician,3597,Medium,No,No,4,2,3
+28,26-35,Research & Development,Laboratory Technician,2515,Low,Yes,Yes,1,4,2
+26,26-35,Research & Development,Laboratory Technician,4420,Medium,No,No,8,4,3
+30,26-35,Sales,Sales Executive,6578,High,No,No,10,3,3
+40,36-45,Research & Development,Research Scientist,4422,Medium,Yes,No,1,4,1
+35,26-35,Research & Development,Manufacturing Director,10274,Very High,No,No,7,2,4
+34,26-35,Research & Development,Healthcare Representative,5343,Medium,No,No,13,1,3
+35,26-35,Research & Development,Laboratory Technician,2376,Low,No,No,2,4,4
+43,36-45,Sales,Sales Executive,5346,Medium,No,Yes,4,3,2
+32,26-35,Sales,Sales Representative,2827,Low,No,No,1,1,3
+56,55+,Research & Development,Manager,19943,Very High,No,No,5,1,3
+29,26-35,Research & Development,Laboratory Technician,3131,Medium,No,No,10,4,3
+19,18-25,Research & Development,Research Scientist,2552,Low,No,No,1,1,3
+45,36-45,Research & Development,Research Scientist,4477,Medium,Yes,No,3,3,2
+37,36-45,Research & Development,Manufacturing Director,6474,High,No,No,14,4,2
+20,18-25,Research & Development,Laboratory Technician,3033,Medium,No,No,2,3,2
+44,36-45,Research & Development,Research Scientist,2936,Low,Yes,Yes,6,3,3
+53,46-55,Research & Development,Manager,18606,Very High,No,No,7,3,3
+29,26-35,Research & Development,Research Scientist,2168,Low,Yes,No,5,4,2
+22,18-25,Research & Development,Research Scientist,2853,Low,Yes,Yes,0,4,3
+46,46-55,Sales,Manager,17048,Very High,No,No,26,1,3
+44,36-45,Research & Development,Research Scientist,2290,Low,No,No,0,3,3
+33,26-35,Human Resources,Human Resources,3600,Medium,No,No,5,3,3
+41,36-45,Research & Development,Research Scientist,2107,Low,No,Yes,1,1,1
+30,26-35,Sales,Sales Executive,4115,Medium,No,No,4,1,3
+40,36-45,Sales,Sales Executive,4327,Medium,No,No,0,2,3
+50,46-55,Research & Development,Manager,17856,Very High,No,No,2,1,3
+28,26-35,Research & Development,Laboratory Technician,3196,Medium,No,No,6,1,3
+46,46-55,Research & Development,Research Director,19081,Very High,No,No,4,2,3
+35,26-35,Sales,Sales Executive,8966,High,Yes,No,7,1,3
+24,18-25,Research & Development,Laboratory Technician,2210,Low,No,Yes,1,2,1
+33,26-35,Sales,Sales Executive,4539,Medium,No,No,10,3,2
+36,36-45,Research & Development,Laboratory Technician,2741,Low,No,No,7,3,3
+30,26-35,Research & Development,Laboratory Technician,3491,Medium,No,No,10,3,2
+44,36-45,Research & Development,Research Scientist,4541,Medium,No,No,20,4,3
+20,18-25,Sales,Sales Representative,2678,Low,No,No,2,4,3
+46,46-55,Research & Development,Manufacturing Director,7379,High,No,No,6,4,2
+42,36-45,Human Resources,Human Resources,6272,High,No,No,4,1,4
+60,55+,Sales,Sales Executive,5220,Medium,Yes,No,11,4,3
+32,26-35,Research & Development,Laboratory Technician,2743,Low,No,No,2,2,3
+32,26-35,Research & Development,Research Scientist,4998,Medium,Yes,No,8,3,3
+36,36-45,Research & Development,Manufacturing Director,10252,Very High,Yes,No,7,1,3
+33,26-35,Research & Development,Research Scientist,2781,Low,No,No,14,4,3
+40,36-45,Sales,Sales Executive,6852,High,No,No,5,2,4
+25,18-25,Sales,Sales Executive,4950,Medium,No,No,4,4,3
+30,26-35,Research & Development,Research Scientist,3579,Medium,Yes,No,11,2,3
+42,36-45,Research & Development,Research Director,13191,Very High,Yes,No,1,1,3
+35,26-35,Sales,Sales Executive,10377,Very High,Yes,No,13,4,2
+27,26-35,Research & Development,Research Scientist,2235,Low,Yes,No,9,1,2
+54,46-55,Research & Development,Manufacturing Director,10502,Very High,No,No,5,3,1
+44,36-45,Research & Development,Research Scientist,2011,Low,No,No,10,4,3
+19,18-25,Research & Development,Research Scientist,1859,Low,Yes,Yes,1,2,4
+29,26-35,Research & Development,Research Scientist,3760,Medium,No,No,3,4,3
+54,46-55,Research & Development,Research Director,17779,Very High,No,No,10,4,3
+31,26-35,Research & Development,Healthcare Representative,6833,High,Yes,No,6,1,2
+31,26-35,Research & Development,Healthcare Representative,6812,High,No,No,10,1,3
+59,55+,Sales,Sales Executive,5171,Medium,No,No,6,4,3
+43,36-45,Research & Development,Research Director,19740,Very High,No,No,8,4,3
+49,46-55,Research & Development,Manager,18711,Very High,No,No,1,3,4
+36,36-45,Research & Development,Research Scientist,3692,Medium,No,No,11,2,2
+48,46-55,Research & Development,Laboratory Technician,2559,Low,No,No,1,2,2
+27,26-35,Research & Development,Research Scientist,2517,Low,No,No,5,3,3
+29,26-35,Research & Development,Healthcare Representative,6623,High,Yes,No,6,4,3
+48,46-55,Research & Development,Research Director,18265,Very High,No,No,1,4,4
+29,26-35,Research & Development,Research Director,16124,Very High,No,No,7,4,2
+34,26-35,Research & Development,Research Scientist,2585,Low,No,No,1,3,2
+44,36-45,Sales,Manager,18213,Very High,No,No,22,2,3
+33,26-35,Sales,Sales Executive,8380,High,Yes,No,9,3,3
+19,18-25,Research & Development,Research Scientist,2994,Low,Yes,No,1,4,3
+23,18-25,Research & Development,Research Scientist,1223,Low,No,No,1,3,3
+25,18-25,Sales,Sales Representative,1118,Low,Yes,Yes,1,4,3
+26,26-35,Research & Development,Research Scientist,2875,Low,Yes,No,8,4,2
+45,36-45,Sales,Manager,18824,Very High,Yes,Yes,24,2,3
+55,46-55,Research & Development,Healthcare Representative,13577,Very High,Yes,No,33,2,3
+21,18-25,Research & Development,Laboratory Technician,2625,Low,No,Yes,2,3,1
+46,46-55,Sales,Manager,18789,Very High,No,No,11,2,3
+34,26-35,Sales,Sales Executive,4538,Medium,Yes,No,3,1,3
+51,46-55,Sales,Manager,19847,Very High,Yes,No,29,2,2
+59,55+,Research & Development,Manufacturing Director,10512,Very High,No,No,9,4,2
+34,26-35,Research & Development,Laboratory Technician,4444,Medium,No,No,11,2,4
+28,26-35,Research & Development,Laboratory Technician,2154,Low,Yes,No,4,3,2
+44,36-45,Research & Development,Manager,19190,Very High,No,No,25,1,2
+34,26-35,Human Resources,Human Resources,4490,Medium,No,No,10,2,4
+35,26-35,Research & Development,Research Scientist,3506,Medium,Yes,No,3,3,3
+42,36-45,Research & Development,Research Scientist,2372,Low,Yes,No,1,2,3
+43,36-45,Sales,Sales Executive,10231,Very High,No,No,21,4,4
+36,36-45,Research & Development,Manufacturing Director,5410,Medium,Yes,No,16,2,3
+44,36-45,Research & Development,Healthcare Representative,7978,High,No,Yes,10,4,3
+28,26-35,Research & Development,Laboratory Technician,3867,Medium,Yes,No,2,4,3
+51,46-55,Research & Development,Laboratory Technician,2838,Low,No,No,7,3,2
+30,26-35,Research & Development,Manufacturing Director,4695,Medium,Yes,No,8,3,3
+29,26-35,Research & Development,Laboratory Technician,3339,Medium,Yes,Yes,7,3,3
+28,26-35,Research & Development,Research Scientist,2080,Low,No,No,3,1,2
+25,18-25,Research & Development,Research Scientist,2096,Low,No,No,2,2,2
+32,26-35,Sales,Sales Executive,6209,High,No,No,10,4,4
+45,36-45,Research & Development,Manager,18061,Very High,No,No,0,2,3
+39,36-45,Research & Development,Manager,17123,Very High,Yes,No,19,2,3
+58,55+,Research & Development,Research Scientist,2372,Low,No,No,2,3,3
+32,26-35,Research & Development,Laboratory Technician,4883,Medium,No,Yes,10,3,3
+39,36-45,Research & Development,Research Scientist,3904,Medium,No,Yes,5,1,3
+30,26-35,Research & Development,Laboratory Technician,4627,Medium,No,No,9,4,3
+36,36-45,Research & Development,Healthcare Representative,7094,High,No,No,7,3,3
+46,46-55,Human Resources,Human Resources,3423,Medium,No,No,7,1,4
+28,26-35,Research & Development,Laboratory Technician,6674,High,No,No,9,4,3
+50,46-55,Research & Development,Research Director,16880,Very High,Yes,No,3,1,3
+40,36-45,Sales,Sales Executive,9094,High,Yes,Yes,5,2,3
+52,46-55,Sales,Sales Executive,8446,High,Yes,Yes,8,2,2
+30,26-35,Research & Development,Manager,11916,Very High,Yes,No,9,1,3
+39,36-45,Research & Development,Manufacturing Director,4534,Medium,No,No,8,3,3
+31,26-35,Sales,Sales Executive,9852,High,Yes,No,10,3,2
+41,36-45,Sales,Sales Executive,6151,High,No,No,19,2,3
+31,26-35,Sales,Sales Representative,2302,Low,Yes,Yes,3,2,4
+44,36-45,Research & Development,Laboratory Technician,2362,Low,No,Yes,3,1,4
+42,36-45,Research & Development,Manager,17861,Very High,Yes,No,20,3,2
+55,46-55,Research & Development,Manager,19187,Very High,No,No,19,3,3
+56,55+,Human Resources,Manager,19717,Very High,No,No,7,2,3
+40,36-45,Research & Development,Research Scientist,3544,Medium,No,No,4,3,3
+34,26-35,Research & Development,Healthcare Representative,8500,High,No,No,9,4,2
+40,36-45,Research & Development,Research Scientist,4661,Medium,No,No,9,4,3
+41,36-45,Sales,Sales Executive,4103,Medium,No,No,9,1,3
+35,26-35,Research & Development,Research Scientist,4249,Medium,Yes,No,9,3,3
+51,46-55,Human Resources,Manager,14026,Very High,Yes,No,33,2,3
+38,36-45,Sales,Sales Executive,6893,High,No,No,7,1,3
+34,26-35,Sales,Sales Executive,6125,High,No,No,10,1,4
+25,18-25,Research & Development,Laboratory Technician,3669,Medium,No,No,3,4,2
+58,55+,Research & Development,Manufacturing Director,10008,Very High,Yes,Yes,10,1,2
+40,36-45,Research & Development,Laboratory Technician,2387,Low,No,No,4,2,3
+36,36-45,Sales,Sales Executive,4639,Medium,No,No,15,1,2
+48,46-55,Research & Development,Manufacturing Director,7898,High,No,No,10,4,3
+27,26-35,Sales,Sales Representative,2534,Low,No,No,1,4,3
+51,46-55,Research & Development,Manufacturing Director,13142,Very High,No,No,5,2,2
+18,,Research & Development,Laboratory Technician,1611,Low,No,No,0,4,4
+35,26-35,Research & Development,Laboratory Technician,5363,Medium,No,No,9,4,3
+27,26-35,Sales,Sales Executive,5071,Medium,No,No,6,4,3
+55,46-55,Sales,Sales Executive,13695,Very High,Yes,Yes,19,3,2
+56,55+,Research & Development,Manufacturing Director,13402,Very High,Yes,No,19,2,3
+34,26-35,Research & Development,Research Scientist,2029,Low,No,No,5,3,3
+40,36-45,Research & Development,Healthcare Representative,6377,High,No,No,12,3,3
+34,26-35,Research & Development,Laboratory Technician,5429,Medium,No,No,8,3,3
+31,26-35,Sales,Sales Representative,2785,Low,No,Yes,1,4,4
+35,26-35,Sales,Sales Executive,4614,Medium,Yes,Yes,4,3,2
+38,36-45,Research & Development,Research Scientist,2610,Low,No,No,4,3,3
+34,26-35,Research & Development,Healthcare Representative,6687,High,No,No,14,4,4
+28,26-35,Sales,Sales Executive,4724,Medium,No,No,5,1,3
+31,26-35,Research & Development,Manufacturing Director,6179,High,Yes,Yes,10,3,2
+39,36-45,Sales,Sales Executive,6120,High,Yes,No,5,4,4
+51,46-55,Sales,Sales Executive,10596,Very High,No,No,4,2,3
+41,36-45,Research & Development,Research Scientist,5467,Medium,Yes,No,6,4,2
+37,36-45,Research & Development,Research Scientist,2996,Low,Yes,No,6,3,3
+33,26-35,Sales,Sales Executive,9998,High,No,No,5,4,4
+32,26-35,Sales,Sales Executive,4078,Medium,Yes,No,3,2,2
+39,36-45,Research & Development,Healthcare Representative,10920,Very High,No,No,6,3,3
+25,18-25,Sales,Sales Executive,6232,High,No,No,3,3,2
+52,46-55,Research & Development,Manufacturing Director,13247,Very High,Yes,No,5,3,2
+43,36-45,Research & Development,Research Scientist,4081,Medium,Yes,No,20,3,1
+27,26-35,Sales,Sales Executive,5769,Medium,Yes,No,6,4,3
+27,26-35,Research & Development,Research Scientist,2394,Low,Yes,Yes,8,3,3
+26,26-35,Research & Development,Research Scientist,3904,Medium,No,No,4,4,3
+42,36-45,Human Resources,Manager,16799,Very High,No,No,20,1,3
+52,46-55,Research & Development,Laboratory Technician,2950,Low,No,No,5,1,1
+37,36-45,Research & Development,Laboratory Technician,3629,Medium,No,No,3,3,3
+35,26-35,Research & Development,Manufacturing Director,9362,High,No,No,2,4,3
+25,18-25,Research & Development,Laboratory Technician,3229,Medium,No,No,3,4,2
+26,26-35,Research & Development,Laboratory Technician,3578,Medium,No,No,7,1,3
+29,26-35,Human Resources,Human Resources,7988,High,No,No,10,1,2
+49,46-55,Research & Development,Laboratory Technician,4284,Medium,No,Yes,4,1,3
+29,26-35,Research & Development,Healthcare Representative,7553,High,Yes,Yes,8,4,3
+54,46-55,Research & Development,Research Director,17328,Very High,No,No,20,4,2
+58,55+,Research & Development,Research Director,19701,Very High,Yes,No,9,1,3
+55,46-55,Research & Development,Research Director,14732,Very High,No,No,7,4,4
+36,36-45,Sales,Sales Executive,9278,High,Yes,No,5,2,3
+31,26-35,Sales,Sales Representative,1359,Low,No,Yes,1,3,3
+30,26-35,Sales,Sales Executive,4779,Medium,No,No,3,1,3
+31,26-35,Research & Development,Research Director,16422,Very High,No,No,3,2,4
+34,26-35,Research & Development,Research Scientist,2996,Low,No,No,4,1,3
+31,26-35,Research & Development,Research Scientist,1261,Low,No,Yes,1,2,4
+27,26-35,Research & Development,Laboratory Technician,2099,Low,No,No,5,1,4
+36,36-45,Research & Development,Laboratory Technician,5810,Medium,No,No,10,4,2
+36,36-45,Sales,Sales Executive,5647,Medium,No,No,3,1,2
+47,46-55,Research & Development,Research Scientist,3420,Medium,No,No,6,4,2
+25,18-25,Sales,Sales Representative,4400,Medium,No,Yes,3,1,3
+37,36-45,Research & Development,Laboratory Technician,3500,Medium,No,No,6,3,1
+56,55+,Research & Development,Research Scientist,2066,Low,No,No,3,1,4
+47,46-55,Research & Development,Research Director,17169,Very High,No,No,20,3,4
+24,18-25,Sales,Sales Executive,4162,Medium,Yes,No,5,3,3
+32,26-35,Sales,Sales Executive,9204,High,No,No,4,4,2
+34,26-35,Research & Development,Laboratory Technician,3294,Medium,No,No,5,2,2
+41,36-45,Research & Development,Research Scientist,2127,Low,Yes,No,4,3,2
+40,36-45,Research & Development,Laboratory Technician,3975,Medium,No,No,8,3,4
+31,26-35,Sales,Sales Executive,10793,Very High,No,No,13,4,3
+46,46-55,Sales,Sales Executive,10096,Very High,No,Yes,7,4,4
+39,36-45,Research & Development,Laboratory Technician,3646,Medium,Yes,Yes,1,1,4
+31,26-35,Research & Development,Manufacturing Director,7446,High,No,Yes,10,2,3
+45,36-45,Research & Development,Healthcare Representative,10851,Very High,Yes,No,7,1,3
+31,26-35,Human Resources,Human Resources,2109,Low,No,No,3,2,3
+31,26-35,Research & Development,Laboratory Technician,3722,Medium,Yes,Yes,2,4,1
+45,36-45,Research & Development,Manufacturing Director,9380,High,Yes,No,3,4,4
+48,46-55,Sales,Sales Executive,5486,Medium,No,No,2,1,3
+34,26-35,Human Resources,Human Resources,2742,Low,No,Yes,2,3,3
+40,36-45,Research & Development,Research Director,13757,Very High,No,No,9,2,3
+28,26-35,Sales,Sales Executive,8463,High,No,No,5,1,3
+44,36-45,Research & Development,Laboratory Technician,3162,Medium,No,No,5,3,3
+53,46-55,Research & Development,Research Director,16598,Very High,No,No,9,2,2
+49,46-55,Research & Development,Healthcare Representative,6651,High,No,No,3,3,2
+40,36-45,Research & Development,Research Scientist,2345,Low,No,No,3,3,4
+44,36-45,Research & Development,Research Scientist,3420,Medium,No,No,5,2,2
+33,26-35,Sales,Sales Executive,4373,Medium,No,No,4,1,3
+34,26-35,Sales,Sales Executive,4759,Medium,No,No,13,1,3
+30,26-35,Sales,Sales Executive,5301,Medium,No,No,2,3,2
+42,36-45,Research & Development,Laboratory Technician,3673,Medium,No,No,12,4,3
+44,36-45,Sales,Sales Executive,4768,Medium,No,No,1,3,2
+30,26-35,Research & Development,Research Scientist,1274,Low,No,No,1,3,2
+57,55+,Research & Development,Research Scientist,4900,Medium,No,No,12,3,2
+49,46-55,Research & Development,Healthcare Representative,10466,Very High,No,No,8,2,3
+34,26-35,Research & Development,Research Director,17007,Very High,No,No,14,1,2
+28,26-35,Sales,Sales Representative,2909,Low,No,Yes,3,3,4
+29,26-35,Sales,Sales Executive,5765,Medium,No,Yes,5,2,1
+34,26-35,Sales,Sales Executive,4599,Medium,Yes,Yes,15,2,4
+35,26-35,Sales,Sales Representative,2404,Low,No,No,1,3,3
+24,18-25,Research & Development,Laboratory Technician,3172,Medium,Yes,Yes,0,1,2
+24,18-25,Sales,Sales Representative,2033,Low,No,No,1,2,3
+44,36-45,Research & Development,Manufacturing Director,10209,Very High,Yes,No,2,3,2
+29,26-35,Sales,Sales Executive,8620,High,No,No,10,3,3
+30,26-35,Human Resources,Human Resources,2064,Low,No,No,5,3,4
+55,46-55,Research & Development,Healthcare Representative,4035,Medium,Yes,No,3,3,3
+33,26-35,Research & Development,Laboratory Technician,3838,Medium,No,No,5,2,3
+47,46-55,Sales,Sales Executive,4591,Medium,Yes,No,5,3,2
+28,26-35,Research & Development,Laboratory Technician,2561,Low,No,Yes,0,1,2
+28,26-35,Research & Development,Research Scientist,1563,Low,No,No,1,3,1
+28,26-35,Sales,Sales Executive,4898,Medium,No,No,4,1,3
+49,46-55,Research & Development,Laboratory Technician,4789,Medium,No,No,3,1,3
+29,26-35,Research & Development,Laboratory Technician,3180,Medium,No,No,3,2,3
+28,26-35,Research & Development,Manufacturing Director,6549,High,No,No,8,2,2
+33,26-35,Research & Development,Healthcare Representative,6388,High,Yes,No,0,3,3
+32,26-35,Research & Development,Manager,11244,Very High,No,No,5,4,4
+54,46-55,Research & Development,Manager,16032,Very High,No,No,14,4,3
+29,26-35,Research & Development,Research Scientist,2362,Low,No,Yes,9,1,1
+44,36-45,Research & Development,Research Director,16328,Very High,No,No,20,1,4
+39,36-45,Research & Development,Manufacturing Director,8376,High,No,No,2,2,3
+46,46-55,Sales,Manager,16606,Very High,No,No,13,2,4
+35,26-35,Research & Development,Healthcare Representative,8606,High,No,No,11,2,1
+23,18-25,Research & Development,Laboratory Technician,2272,Low,No,No,4,3,3
+40,36-45,Research & Development,Laboratory Technician,2018,Low,No,Yes,5,1,1
+34,26-35,Sales,Sales Executive,7083,High,Yes,No,10,3,3
+31,26-35,Research & Development,Research Scientist,4084,Medium,No,Yes,7,3,1
+50,46-55,Research & Development,Research Director,14411,Very High,Yes,No,32,4,3
+34,26-35,Sales,Sales Representative,2308,Low,Yes,No,11,3,3
+42,36-45,Research & Development,Laboratory Technician,4841,Medium,No,No,1,2,3
+37,36-45,Research & Development,Research Scientist,4285,Medium,No,No,10,4,3
+29,26-35,Research & Development,Healthcare Representative,9715,High,No,No,7,1,3
+33,26-35,Research & Development,Manufacturing Director,4320,Medium,No,No,5,2,3
+45,36-45,Research & Development,Research Scientist,2132,Low,No,No,5,4,3
+42,36-45,Research & Development,Healthcare Representative,10124,Very High,Yes,No,20,4,1
+40,36-45,Sales,Sales Executive,5473,Medium,No,No,8,1,4
+33,26-35,Research & Development,Laboratory Technician,5207,Medium,Yes,No,15,3,3
+40,36-45,Human Resources,Manager,16437,Very High,Yes,No,21,4,3
+24,18-25,Research & Development,Laboratory Technician,2296,Low,No,No,1,1,3
+40,36-45,Research & Development,Healthcare Representative,4069,Medium,Yes,No,2,4,3
+45,36-45,Research & Development,Healthcare Representative,7441,High,No,No,10,2,3
+35,26-35,Sales,Sales Representative,2430,Low,No,No,5,3,3
+32,26-35,Research & Development,Research Scientist,5878,Medium,No,No,7,2,3
+36,36-45,Sales,Sales Representative,2644,Low,Yes,No,3,4,2
+48,46-55,Sales,Sales Executive,6439,High,No,No,8,3,3
+29,26-35,Research & Development,Research Scientist,2451,Low,No,No,1,3,2
+33,26-35,Sales,Sales Executive,6392,High,No,No,2,1,1
+30,26-35,Sales,Sales Executive,9714,High,No,Yes,10,1,3
+38,36-45,Human Resources,Human Resources,6077,High,No,No,6,3,3
+35,26-35,Research & Development,Laboratory Technician,2450,Low,No,No,3,1,3
+30,26-35,Sales,Sales Executive,9250,High,No,No,4,2,3
+35,26-35,Research & Development,Laboratory Technician,2074,Low,Yes,Yes,1,1,3
+53,46-55,Research & Development,Manufacturing Director,10169,Very High,No,Yes,33,4,3
+38,36-45,Research & Development,Manufacturing Director,4855,Medium,No,Yes,5,2,3
+32,26-35,Research & Development,Research Scientist,4087,Medium,No,No,6,1,2
+48,46-55,Research & Development,Research Scientist,2367,Low,No,No,8,1,2
+34,26-35,Research & Development,Research Scientist,2972,Low,No,No,1,4,1
+55,46-55,Sales,Manager,19586,Very High,No,No,36,4,3
+34,26-35,Research & Development,Research Scientist,5484,Medium,No,No,2,4,2
+26,26-35,Research & Development,Research Scientist,2061,Low,No,No,1,4,3
+38,36-45,Sales,Sales Executive,9924,High,No,No,9,2,3
+38,36-45,Sales,Sales Executive,4198,Medium,No,No,3,2,4
+36,36-45,Sales,Sales Executive,6815,High,No,No,1,3,3
+29,26-35,Research & Development,Laboratory Technician,4723,Medium,Yes,No,10,1,3
+35,26-35,Research & Development,Healthcare Representative,6142,High,Yes,No,5,3,3
+39,36-45,Sales,Sales Executive,8237,High,No,No,7,3,3
+29,26-35,Research & Development,Healthcare Representative,8853,High,No,No,6,4,4
+50,46-55,Sales,Manager,19331,Very High,Yes,No,1,3,3
+23,18-25,Research & Development,Research Scientist,2073,Low,No,No,2,3,3
+36,36-45,Research & Development,Laboratory Technician,5562,Medium,Yes,No,3,1,3
+42,36-45,Research & Development,Manager,19613,Very High,No,No,1,4,3
+35,26-35,Research & Development,Laboratory Technician,3407,Medium,No,No,10,3,2
+34,26-35,Research & Development,Healthcare Representative,5063,Medium,No,No,8,3,2
+40,36-45,Sales,Sales Executive,4639,Medium,No,No,5,1,3
+43,36-45,Research & Development,Laboratory Technician,4876,Medium,No,No,6,2,3
+35,26-35,Research & Development,Laboratory Technician,2690,Low,No,No,1,4,2
+46,46-55,Sales,Manager,17567,Very High,No,No,26,1,1
+28,26-35,Research & Development,Laboratory Technician,2408,Low,Yes,Yes,1,2,3
+22,18-25,Research & Development,Research Scientist,2814,Low,Yes,No,4,3,2
+50,46-55,Research & Development,Healthcare Representative,11245,Very High,Yes,No,30,3,3
+32,26-35,Research & Development,Research Scientist,3312,Medium,No,No,3,4,3
+44,36-45,Research & Development,Research Director,19049,Very High,Yes,No,22,4,2
+30,26-35,Research & Development,Research Scientist,2141,Low,No,No,6,2,2
+45,36-45,Research & Development,Laboratory Technician,5769,Medium,Yes,No,10,1,3
+45,36-45,Sales,Sales Executive,4385,Medium,No,No,10,1,3
+31,26-35,Sales,Sales Executive,5332,Medium,No,No,5,1,3
+36,36-45,Research & Development,Manufacturing Director,4663,Medium,Yes,No,3,3,3
+34,26-35,Research & Development,Manufacturing Director,4724,Medium,No,No,9,4,3
+49,46-55,Research & Development,Laboratory Technician,3211,Medium,No,No,9,1,2
+39,36-45,Research & Development,Manufacturing Director,5377,Medium,No,No,7,1,3
+27,26-35,Research & Development,Laboratory Technician,4066,Medium,No,No,7,1,3
+35,26-35,Research & Development,Research Scientist,5208,Medium,No,No,16,1,3
+28,26-35,Research & Development,Manufacturing Director,4877,Medium,No,No,5,1,2
+21,18-25,Research & Development,Research Scientist,3117,Medium,No,No,2,4,3
+18,,Sales,Sales Representative,1569,Low,Yes,Yes,0,4,4
+47,46-55,Human Resources,Manager,19658,Very High,No,No,5,3,3
+39,36-45,Research & Development,Laboratory Technician,3069,Medium,No,No,10,3,3
+40,36-45,Research & Development,Manufacturing Director,10435,Very High,No,No,18,3,3
+35,26-35,Research & Development,Healthcare Representative,4148,Medium,No,No,14,3,3
+37,36-45,Research & Development,Manufacturing Director,5768,Medium,No,No,4,3,2
+39,36-45,Research & Development,Manufacturing Director,5042,Medium,No,No,9,3,1
+45,36-45,Research & Development,Manufacturing Director,5770,Medium,No,No,10,4,3
+38,36-45,Research & Development,Manufacturing Director,7756,High,Yes,No,5,3,4
+35,26-35,Sales,Sales Executive,10306,Very High,No,Yes,13,1,3
+37,36-45,Research & Development,Research Scientist,3936,Medium,No,No,8,2,1
+40,36-45,Research & Development,Manufacturing Director,7945,High,Yes,No,4,4,2
+44,36-45,Human Resources,Human Resources,5743,Medium,Yes,No,10,4,3
+48,46-55,Research & Development,Manager,15202,Very High,No,No,2,4,3
+35,26-35,Sales,Sales Executive,5440,Medium,Yes,Yes,2,4,2
+24,18-25,Research & Development,Research Scientist,3760,Medium,Yes,No,6,4,3
+27,26-35,Research & Development,Research Scientist,3517,Medium,No,No,3,3,3
+27,26-35,Research & Development,Research Scientist,2580,Low,No,No,4,4,2
+40,36-45,Research & Development,Laboratory Technician,2166,Low,Yes,Yes,4,1,1
+29,26-35,Sales,Sales Executive,5869,Medium,No,No,5,3,3
+36,36-45,Research & Development,Healthcare Representative,8008,High,No,No,3,1,3
+25,18-25,Research & Development,Manufacturing Director,5206,Medium,No,No,7,3,3
+39,36-45,Research & Development,Manufacturing Director,5295,Medium,No,No,5,2,3
+49,46-55,Research & Development,Research Director,16413,Very High,No,No,4,2,3
+50,46-55,Research & Development,Research Director,13269,Very High,No,No,14,1,3
+20,18-25,Sales,Sales Representative,2783,Low,No,No,2,3,3
+34,26-35,Research & Development,Research Scientist,5433,Medium,No,No,11,2,3
+36,36-45,Research & Development,Laboratory Technician,2013,Low,No,No,4,2,3
+49,46-55,Research & Development,Healthcare Representative,13966,Very High,Yes,No,15,3,3
+36,36-45,Research & Development,Manufacturing Director,4374,Medium,No,No,3,3,3
+36,36-45,Research & Development,Healthcare Representative,6842,High,No,No,5,1,3
+54,46-55,Research & Development,Manager,17426,Very High,No,No,10,3,3
+43,36-45,Research & Development,Research Director,17603,Very High,No,No,14,3,3
+35,26-35,Sales,Sales Executive,4581,Medium,Yes,Yes,11,4,4
+38,36-45,Research & Development,Research Scientist,4735,Medium,No,No,13,4,4
+29,26-35,Sales,Sales Executive,4187,Medium,Yes,No,10,2,2
+33,26-35,Sales,Sales Executive,5505,Medium,No,No,6,4,3
+32,26-35,Research & Development,Research Scientist,5470,Medium,No,No,9,2,2
+31,26-35,Sales,Sales Executive,5476,Medium,No,No,10,4,3
+49,46-55,Research & Development,Laboratory Technician,2587,Low,Yes,No,2,1,2
+38,36-45,Research & Development,Laboratory Technician,2440,Low,No,No,4,2,3
+47,46-55,Sales,Manager,15972,Very High,No,No,3,2,3
+49,46-55,Research & Development,Manager,15379,Very High,No,No,8,3,3
+41,36-45,Sales,Sales Executive,7082,High,Yes,No,2,3,3
+20,18-25,Sales,Sales Representative,2728,Low,No,No,2,1,3
+33,26-35,Sales,Sales Executive,5368,Medium,Yes,No,6,4,3
+36,36-45,Research & Development,Healthcare Representative,5347,Medium,No,No,3,3,2
+44,36-45,Human Resources,Human Resources,3195,Medium,Yes,No,2,4,3
+23,18-25,Research & Development,Laboratory Technician,3989,Medium,Yes,Yes,5,3,3
+38,36-45,Research & Development,Laboratory Technician,3306,Medium,No,No,0,3,2
+53,46-55,Research & Development,Healthcare Representative,7005,High,No,No,4,4,3
+48,46-55,Sales,Sales Representative,2655,Low,Yes,Yes,9,3,3
+32,26-35,Research & Development,Laboratory Technician,1393,Low,No,Yes,1,2,3
+26,26-35,Research & Development,Laboratory Technician,2570,Low,No,No,7,4,3
+55,46-55,Research & Development,Research Scientist,3537,Medium,No,No,4,2,3
+34,26-35,Research & Development,Laboratory Technician,3986,Medium,No,No,15,4,4
+60,55+,Research & Development,Healthcare Representative,10883,Very High,No,No,1,4,4
+33,26-35,Research & Development,Laboratory Technician,2028,Low,No,No,14,2,3
+37,36-45,Sales,Sales Executive,9525,High,No,No,6,4,2
+34,26-35,Research & Development,Research Scientist,2929,Low,No,No,10,4,3
+23,18-25,Sales,Sales Representative,2275,Low,Yes,Yes,3,4,3
+44,36-45,Research & Development,Healthcare Representative,7879,High,Yes,No,8,4,3
+35,26-35,Research & Development,Research Scientist,4930,Medium,Yes,No,5,4,4
+43,36-45,Sales,Sales Executive,7847,High,Yes,No,10,4,3
+24,18-25,Research & Development,Research Scientist,4401,Medium,No,No,5,3,3
+41,36-45,Sales,Sales Executive,9241,High,No,No,10,3,3
+29,26-35,Research & Development,Laboratory Technician,2974,Low,No,No,5,3,3
+36,36-45,Sales,Sales Representative,4502,Medium,No,No,13,4,2
+45,36-45,Research & Development,Healthcare Representative,10748,Very High,No,No,23,3,2
+24,18-25,Human Resources,Human Resources,1555,Low,No,Yes,1,3,3
+47,46-55,Sales,Sales Executive,12936,Very High,No,Yes,23,3,1
+26,26-35,Research & Development,Laboratory Technician,2305,Low,No,No,3,3,4
+45,36-45,Research & Development,Research Director,16704,Very High,No,No,21,2,3
+32,26-35,Research & Development,Research Scientist,3433,Medium,No,No,5,3,2
+31,26-35,Research & Development,Laboratory Technician,3477,Medium,No,No,5,3,4
+41,36-45,Human Resources,Human Resources,6430,High,No,No,3,2,3
+40,36-45,Research & Development,Manufacturing Director,6516,High,Yes,No,1,1,3
+24,18-25,Research & Development,Laboratory Technician,3907,Medium,No,No,6,1,4
+46,46-55,Research & Development,Healthcare Representative,5562,Medium,No,No,10,2,3
+35,26-35,Research & Development,Manufacturing Director,6883,High,No,No,7,3,3
+30,26-35,Research & Development,Research Scientist,2862,Low,No,No,10,4,2
+47,46-55,Sales,Sales Executive,4978,Medium,No,No,1,2,1
+46,46-55,Sales,Sales Executive,10368,Very High,Yes,No,10,4,2
+36,36-45,Sales,Sales Executive,6134,High,Yes,Yes,2,1,3
+32,26-35,Sales,Sales Executive,6735,High,No,Yes,0,2,3
+23,18-25,Research & Development,Laboratory Technician,3295,Medium,No,No,3,2,1
+31,26-35,Research & Development,Manufacturing Director,5238,Medium,No,No,5,4,2
+39,36-45,Research & Development,Laboratory Technician,6472,High,Yes,No,9,4,3
+32,26-35,Sales,Sales Executive,9610,High,No,No,4,3,1
+40,36-45,Sales,Manager,19833,Very High,No,No,21,2,2
+45,36-45,Human Resources,Human Resources,9756,High,No,No,5,3,4
+30,26-35,Research & Development,Research Scientist,4968,Medium,No,No,9,1,3
+24,18-25,Human Resources,Human Resources,2145,Low,No,No,2,4,3
+30,26-35,Human Resources,Human Resources,2180,Low,No,Yes,4,4,2
+31,26-35,Sales,Sales Executive,8346,High,No,No,5,3,3
+27,26-35,Research & Development,Research Scientist,3445,Medium,No,No,6,4,2
+29,26-35,Sales,Sales Representative,2760,Low,No,Yes,2,2,3
+29,26-35,Research & Development,Healthcare Representative,6294,High,Yes,No,3,3,4
+30,26-35,Sales,Sales Executive,7140,High,No,No,7,1,3
+34,26-35,Research & Development,Research Scientist,2932,Low,Yes,No,5,4,3
+33,26-35,Sales,Sales Executive,5147,Medium,No,No,11,2,2
+49,46-55,Sales,Sales Executive,4507,Medium,No,No,5,4,4
+33,26-35,Sales,Sales Executive,8564,High,Yes,Yes,0,1,2
+38,36-45,Research & Development,Laboratory Technician,2468,Low,No,No,6,2,2
+31,26-35,Sales,Sales Executive,8161,High,No,Yes,1,3,3
+29,26-35,Research & Development,Research Scientist,2109,Low,No,No,1,1,3
+30,26-35,Research & Development,Healthcare Representative,5294,Medium,No,No,7,3,3
+32,26-35,Research & Development,Research Scientist,2718,Low,No,No,7,2,3
+38,36-45,Research & Development,Healthcare Representative,5811,Medium,Yes,No,1,4,3
+43,36-45,Research & Development,Research Scientist,2437,Low,Yes,Yes,1,3,3
+42,36-45,Research & Development,Laboratory Technician,2766,Low,No,No,5,2,2
+55,46-55,Research & Development,Research Director,19038,Very High,No,No,1,1,3
+33,26-35,Research & Development,Research Scientist,3055,Medium,No,No,9,2,2
+41,36-45,Research & Development,Laboratory Technician,2289,Low,No,No,5,1,3
+34,26-35,Sales,Sales Executive,4001,Medium,Yes,No,15,3,3
+53,46-55,Research & Development,Manufacturing Director,12965,Very High,Yes,No,3,3,2
+43,36-45,Human Resources,Human Resources,3539,Medium,No,No,9,4,3
+34,26-35,Sales,Sales Executive,6029,High,No,No,2,4,3
+21,18-25,Sales,Sales Representative,2679,Low,No,Yes,1,2,3
+38,36-45,Research & Development,Laboratory Technician,3702,Medium,No,No,5,3,3
+22,18-25,Research & Development,Laboratory Technician,2398,Low,Yes,Yes,1,1,3
+31,26-35,Sales,Sales Executive,5468,Medium,No,No,12,4,3
+51,46-55,Research & Development,Manager,13116,Very High,No,No,2,3,3
+37,36-45,Sales,Sales Executive,4189,Medium,No,No,5,2,3
+46,46-55,Research & Development,Research Director,19328,Very High,Yes,No,2,4,3
+36,36-45,Research & Development,Healthcare Representative,8321,High,Yes,No,12,1,3
+44,36-45,Research & Development,Research Scientist,2342,Low,Yes,Yes,5,2,2
+37,36-45,Human Resources,Human Resources,4071,Medium,No,No,10,2,2
+35,26-35,Sales,Sales Executive,5813,Medium,Yes,Yes,10,4,3
+33,26-35,Research & Development,Research Scientist,3143,Medium,No,No,10,1,3
+28,26-35,Research & Development,Research Scientist,2044,Low,No,No,5,4,4
+39,36-45,Research & Development,Research Director,13464,Very High,No,No,4,3,3
+46,46-55,Sales,Sales Executive,7991,High,No,No,2,2,3
+40,36-45,Research & Development,Laboratory Technician,3377,Medium,No,No,4,1,2
+42,36-45,Research & Development,Healthcare Representative,5538,Medium,No,No,0,1,2
+35,26-35,Research & Development,Manufacturing Director,5762,Medium,No,No,7,4,3
+38,36-45,Human Resources,Human Resources,2592,Low,No,No,11,2,3
+34,26-35,Research & Development,Laboratory Technician,5346,Medium,No,Yes,7,1,2
+37,36-45,Research & Development,Manufacturing Director,4213,Medium,No,Yes,10,1,1
+39,36-45,Sales,Sales Executive,4127,Medium,No,No,2,4,3
+43,36-45,Research & Development,Research Scientist,2438,Low,No,No,3,3,2
+41,36-45,Research & Development,Healthcare Representative,6870,High,No,No,3,2,1
+41,36-45,Sales,Sales Executive,10447,Very High,Yes,No,22,3,4
+30,26-35,Research & Development,Manufacturing Director,9667,High,No,No,7,3,3
+26,26-35,Human Resources,Human Resources,2148,Low,Yes,Yes,5,2,3
+46,46-55,Research & Development,Healthcare Representative,8926,High,No,Yes,9,2,4
+40,36-45,Research & Development,Healthcare Representative,6513,High,No,No,5,4,3
+34,26-35,Sales,Sales Executive,6799,High,No,No,10,3,3
+58,55+,Sales,Manager,16291,Very High,No,No,16,2,2
+35,26-35,Research & Development,Laboratory Technician,2705,Low,No,No,5,3,4
+47,46-55,Research & Development,Manufacturing Director,10333,Very High,Yes,No,22,2,3
+40,36-45,Research & Development,Healthcare Representative,4448,Medium,No,No,7,1,3
+54,46-55,Research & Development,Research Scientist,6854,High,No,No,7,4,2
+31,26-35,Sales,Sales Executive,9637,High,No,No,3,1,3
+28,26-35,Research & Development,Research Scientist,3591,Medium,No,No,3,1,3
+38,36-45,Sales,Sales Representative,5405,Medium,Yes,No,4,4,2
+26,26-35,Sales,Sales Executive,4684,Medium,No,No,5,4,3
+58,55+,Research & Development,Research Director,15787,Very High,Yes,No,2,3,3
+18,,Research & Development,Research Scientist,1514,Low,No,No,0,3,1
+31,26-35,Human Resources,Human Resources,2956,Low,No,Yes,1,1,3
+29,26-35,Human Resources,Human Resources,2335,Low,Yes,Yes,2,1,3
+45,36-45,Sales,Sales Executive,5154,Medium,No,No,8,3,4
+36,36-45,Research & Development,Research Scientist,6962,High,Yes,No,1,2,3
+43,36-45,Sales,Sales Executive,5675,Medium,No,No,7,4,3
+27,26-35,Research & Development,Laboratory Technician,2379,Low,Yes,No,5,4,2
+29,26-35,Research & Development,Laboratory Technician,3812,Medium,No,No,11,4,4
+32,26-35,Sales,Sales Executive,4648,Medium,No,No,0,4,4
+42,36-45,Research & Development,Research Scientist,2936,Low,No,No,6,3,2
+47,46-55,Research & Development,Laboratory Technician,2105,Low,No,No,2,3,3
+46,46-55,Research & Development,Manufacturing Director,8578,High,No,No,9,4,2
+28,26-35,Human Resources,Human Resources,2706,Low,No,No,3,4,3
+29,26-35,Research & Development,Healthcare Representative,6384,High,No,No,7,3,3
+42,36-45,Research & Development,Laboratory Technician,3968,Medium,No,No,0,3,3
+32,26-35,Sales,Sales Executive,9907,High,Yes,Yes,2,2,2
+46,46-55,Sales,Sales Executive,13225,Very High,No,No,19,1,3
+27,26-35,Sales,Sales Representative,3540,Medium,No,No,9,3,3
+29,26-35,Human Resources,Human Resources,2804,Low,No,No,1,2,3
+43,36-45,Research & Development,Manager,19392,Very High,No,No,16,3,3
+48,46-55,Research & Development,Research Director,19665,Very High,No,No,22,2,3
+29,26-35,Research & Development,Research Scientist,2439,Low,Yes,Yes,1,4,2
+46,46-55,Sales,Sales Executive,7314,High,No,Yes,8,2,3
+27,26-35,Research & Development,Research Scientist,4774,Medium,No,No,7,1,2
+39,36-45,Research & Development,Research Scientist,3902,Medium,No,No,2,4,3
+55,46-55,Research & Development,Research Scientist,2662,Low,No,No,5,4,4
+28,26-35,Sales,Sales Representative,2856,Low,No,No,1,2,3
+30,26-35,Sales,Sales Representative,1081,Low,No,Yes,1,4,2
+22,18-25,Research & Development,Research Scientist,2472,Low,Yes,Yes,1,2,3
+36,36-45,Sales,Sales Executive,5673,Medium,Yes,No,10,3,3
+31,26-35,Research & Development,Laboratory Technician,4197,Medium,No,No,10,3,3
+34,26-35,Sales,Sales Executive,9713,High,Yes,No,5,4,3
+29,26-35,Research & Development,Laboratory Technician,2062,Low,No,No,3,1,3
+37,36-45,Research & Development,Research Scientist,4284,Medium,Yes,No,5,1,3
+35,26-35,Research & Development,Manufacturing Director,4788,Medium,Yes,No,3,2,3
+45,36-45,Research & Development,Manufacturing Director,5906,Medium,No,No,9,4,2
+36,36-45,Human Resources,Human Resources,3886,Medium,No,No,10,4,2
+40,36-45,Research & Development,Manager,16823,Very High,No,No,19,1,3
+26,26-35,Research & Development,Research Scientist,2933,Low,Yes,No,1,3,2
+27,26-35,Sales,Sales Executive,6500,High,No,No,8,3,2
+48,46-55,Research & Development,Manager,17174,Very High,No,No,22,4,3
+44,36-45,Research & Development,Healthcare Representative,5033,Medium,No,No,2,1,3
+34,26-35,Research & Development,Research Scientist,2307,Low,Yes,Yes,5,1,3
+56,55+,Research & Development,Laboratory Technician,2587,Low,No,Yes,4,4,3
+36,36-45,Sales,Sales Executive,5507,Medium,No,No,4,2,1
+41,36-45,Sales,Sales Executive,4393,Medium,No,No,5,2,3
+42,36-45,Research & Development,Research Director,13348,Very High,No,No,13,1,4
+31,26-35,Sales,Sales Executive,6583,High,Yes,No,5,4,3
+34,26-35,Sales,Sales Executive,8103,High,Yes,No,4,4,2
+31,26-35,Research & Development,Laboratory Technician,3978,Medium,No,No,2,3,2
+26,26-35,Research & Development,Laboratory Technician,2544,Low,No,No,7,4,3
+45,36-45,Research & Development,Healthcare Representative,5399,Medium,No,No,4,3,3
+33,26-35,Sales,Sales Executive,5487,Medium,No,No,10,3,2
+28,26-35,Sales,Sales Executive,6834,High,Yes,No,7,4,3
+29,26-35,Sales,Sales Representative,1091,Low,No,Yes,1,1,3
+39,36-45,Sales,Sales Executive,5736,Medium,No,No,3,3,3
+27,26-35,Research & Development,Research Scientist,2226,Low,No,No,5,2,2
+34,26-35,Research & Development,Research Scientist,5747,Medium,Yes,No,15,4,3
+28,26-35,Sales,Sales Executive,9854,High,Yes,Yes,2,3,3
+47,46-55,Research & Development,Research Scientist,5467,Medium,No,No,8,2,4
+56,55+,Sales,Sales Executive,5380,Medium,No,No,0,1,3
+39,36-45,Research & Development,Manufacturing Director,5151,Medium,No,No,10,1,3
+38,36-45,Research & Development,Research Scientist,2133,Low,Yes,No,20,2,3
+58,55+,Sales,Manager,17875,Very High,Yes,No,1,4,2
+32,26-35,Research & Development,Research Scientist,2432,Low,Yes,Yes,4,3,3
+38,36-45,Research & Development,Research Scientist,4771,Medium,No,No,5,4,4
+49,46-55,Research & Development,Research Director,19161,Very High,No,No,5,4,3
+42,36-45,Sales,Sales Executive,5087,Medium,Yes,No,0,4,3
+27,26-35,Human Resources,Human Resources,2863,Low,No,Yes,1,2,3
+35,26-35,Sales,Sales Executive,5561,Medium,No,No,5,1,1
+28,26-35,Research & Development,Research Scientist,2144,Low,No,No,5,3,2
+31,26-35,Research & Development,Research Scientist,3065,Medium,Yes,No,4,1,4
+36,36-45,Research & Development,Laboratory Technician,2810,Low,No,No,5,2,3
+34,26-35,Sales,Sales Executive,9888,High,No,No,14,4,2
+34,26-35,Sales,Sales Executive,8628,High,No,No,8,3,2
+26,26-35,Research & Development,Laboratory Technician,2867,Low,No,No,7,1,2
+29,26-35,Research & Development,Healthcare Representative,5373,Medium,No,No,5,1,2
+32,26-35,Research & Development,Healthcare Representative,6667,High,No,No,5,4,3
+31,26-35,Research & Development,Research Scientist,5003,Medium,No,No,10,1,3
+28,26-35,Research & Development,Laboratory Technician,2367,Low,No,Yes,4,4,2
+38,36-45,Sales,Sales Representative,2858,Low,No,No,1,1,2
+35,26-35,Sales,Sales Executive,5204,Medium,Yes,No,10,4,3
+27,26-35,Sales,Sales Executive,4105,Medium,No,No,7,4,3
+32,26-35,Research & Development,Manufacturing Director,9679,High,No,No,1,4,3
+31,26-35,Sales,Sales Executive,5617,Medium,Yes,Yes,10,4,3
+53,46-55,Sales,Sales Executive,10448,Very High,Yes,Yes,2,1,2
+54,46-55,Research & Development,Research Scientist,2897,Low,No,No,4,3,2
+33,26-35,Research & Development,Healthcare Representative,5968,Medium,No,No,9,3,3
+43,36-45,Research & Development,Healthcare Representative,7510,High,No,No,10,3,3
+38,36-45,Human Resources,Human Resources,2991,Low,Yes,No,6,2,3
+55,46-55,Human Resources,Manager,19636,Very High,Yes,No,10,2,3
+31,26-35,Research & Development,Laboratory Technician,1129,Low,Yes,No,1,4,3
+39,36-45,Sales,Sales Executive,13341,Very High,No,No,20,1,3
+42,36-45,Research & Development,Research Scientist,4332,Medium,No,No,20,3,3
+31,26-35,Research & Development,Research Director,11031,Very High,No,No,11,3,4
+54,46-55,Research & Development,Manufacturing Director,4440,Medium,Yes,No,5,1,3
+24,18-25,Research & Development,Healthcare Representative,4617,Medium,No,No,4,3,2
+23,18-25,Research & Development,Laboratory Technician,2647,Low,No,No,5,4,4
+40,36-45,Research & Development,Laboratory Technician,6323,High,No,No,10,3,4
+40,36-45,Sales,Sales Executive,5677,Medium,No,No,11,2,3
+25,18-25,Human Resources,Human Resources,2187,Low,No,No,2,2,3
+30,26-35,Research & Development,Laboratory Technician,3748,Medium,No,No,12,2,2
+25,18-25,Research & Development,Laboratory Technician,3977,Medium,Yes,No,2,3,2
+47,46-55,Research & Development,Healthcare Representative,8633,High,No,No,17,3,3
+33,26-35,Research & Development,Laboratory Technician,2008,Low,No,No,1,3,2
+38,36-45,Sales,Sales Executive,4440,Medium,No,No,15,2,3
+31,26-35,Sales,Sales Representative,3067,Medium,No,No,2,3,3
+38,36-45,Research & Development,Manufacturing Director,5321,Medium,No,No,8,3,3
+42,36-45,Research & Development,Research Scientist,5410,Medium,Yes,No,4,1,2
+41,36-45,Research & Development,Research Scientist,2782,Low,No,No,5,4,3
+47,46-55,Research & Development,Research Director,11957,Very High,No,No,13,2,1
+35,26-35,Research & Development,Laboratory Technician,2660,Low,Yes,No,2,3,3
+22,18-25,Research & Development,Research Scientist,3375,Medium,No,No,3,3,4
+35,26-35,Research & Development,Research Scientist,5098,Medium,No,No,10,3,3
+33,26-35,Research & Development,Healthcare Representative,4878,Medium,Yes,No,9,4,3
+32,26-35,Research & Development,Laboratory Technician,2837,Low,No,No,6,2,3
+40,36-45,Research & Development,Laboratory Technician,2406,Low,No,No,1,4,2
+32,26-35,Sales,Sales Representative,2269,Low,No,No,2,2,3
+39,36-45,Research & Development,Research Scientist,4108,Medium,No,No,7,4,3
+38,36-45,Research & Development,Research Director,13206,Very High,No,No,18,3,3
+32,26-35,Sales,Sales Executive,10422,Very High,No,No,14,4,3
+37,36-45,Research & Development,Research Director,13744,Very High,Yes,No,16,4,3
+25,18-25,Sales,Sales Executive,4907,Medium,Yes,No,5,3,2
+52,46-55,Sales,Sales Representative,3482,Medium,No,No,9,4,2
+44,36-45,Research & Development,Research Scientist,2436,Low,Yes,No,4,4,3
+21,18-25,Sales,Sales Representative,2380,Low,Yes,No,2,1,3
+39,36-45,Research & Development,Manager,19431,Very High,No,No,6,4,2
+23,18-25,Sales,Sales Representative,1790,Low,No,Yes,1,1,2
+36,36-45,Sales,Sales Executive,7644,High,No,No,9,4,3
+36,36-45,Research & Development,Manufacturing Director,5131,Medium,No,No,4,2,3
+56,55+,Research & Development,Healthcare Representative,6306,High,No,No,13,3,2
+29,26-35,Research & Development,Research Scientist,4787,Medium,Yes,Yes,2,4,4
+42,36-45,Research & Development,Manager,18880,Very High,No,No,22,3,2
+56,55+,Research & Development,Laboratory Technician,2339,Low,No,Yes,10,3,1
+41,36-45,Research & Development,Manufacturing Director,13570,Very High,No,No,20,2,3
+34,26-35,Sales,Sales Executive,6712,High,No,No,8,3,3
+36,36-45,Sales,Sales Executive,5406,Medium,No,No,15,4,2
+41,36-45,Sales,Sales Executive,8938,High,No,No,5,2,3
+32,26-35,Research & Development,Research Scientist,2439,Low,No,No,4,1,3
+35,26-35,Human Resources,Human Resources,8837,High,Yes,No,9,4,3
+38,36-45,Sales,Sales Executive,5343,Medium,No,No,10,4,3
+50,46-55,Sales,Sales Executive,6728,High,No,Yes,6,3,3
+36,36-45,Sales,Sales Executive,6652,High,No,No,6,4,2
+45,36-45,Sales,Sales Executive,4850,Medium,No,No,5,3,3
+40,36-45,Research & Development,Research Scientist,2809,Low,No,No,2,3,3
+35,26-35,Research & Development,Healthcare Representative,5689,Medium,Yes,No,10,3,4
+40,36-45,Research & Development,Research Scientist,2001,Low,No,No,5,3,3
+35,26-35,Research & Development,Research Scientist,2977,Low,No,No,4,4,3
+29,26-35,Research & Development,Laboratory Technician,4025,Medium,Yes,No,4,2,3
+29,26-35,Research & Development,Research Scientist,3785,Medium,No,No,5,1,1
+50,46-55,Sales,Sales Executive,10854,Very High,Yes,Yes,3,1,3
+39,36-45,Sales,Sales Executive,12031,Very High,No,No,20,4,2
+31,26-35,Research & Development,Manufacturing Director,9936,High,No,No,9,1,3
+26,26-35,Sales,Sales Representative,2966,Low,No,No,4,3,3
+36,36-45,Research & Development,Laboratory Technician,2571,Low,No,No,5,4,3
+39,36-45,Research & Development,Healthcare Representative,9991,High,No,No,7,1,3
+27,26-35,Research & Development,Manufacturing Director,6142,High,Yes,No,6,2,3
+49,46-55,Sales,Sales Executive,5390,Medium,No,No,9,2,2
+34,26-35,Research & Development,Laboratory Technician,4404,Medium,No,No,4,3,4
